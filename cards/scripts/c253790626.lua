@@ -27,17 +27,17 @@ function s.initial_effect(c)
 	e4:SetTargetRange(LOCATION_HAND+LOCATION_MZONE,0)
 	e4:SetCode(EFFECT_EXTRA_SUMMON_COUNT)
 	e4:SetDescription(aux.Stringid(id,2))
-	e4:SetTarget(aux.TargetBoolFunction(Card.IsCode,253790611,253790612,253790613,253790614,253790615,253790625,253790626))
+	e4:SetTarget(aux.TargetBoolFunction(Card.IsSetCard,0xA24))
 	c:RegisterEffect(e4)
 end
-s.listed_series={0x586}
+s.listed_series={0xA24}
 --Add to hand when summoned or sp summon
 function s.thcost(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(Card.IsDiscardable,tp,LOCATION_HAND,0,1,nil) end
 	Duel.DiscardHand(tp,Card.IsDiscardable,1,1,REASON_COST+REASON_DISCARD)
 end
 function s.thfilter(c,ft,e,tp)
-	return c:IsCode(253790611,253790612,253790613,253790614,253790615,253790625) and c:IsMonster() and not c:IsCode(id)
+	return c:IsSetCard(0xA24) and c:IsMonster() and not c:IsCode(id)
 		and (c:IsAbleToHand() or (ft>0 and c:IsCanBeSpecialSummoned(e,0,tp,false,false)))
 end
 function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk)

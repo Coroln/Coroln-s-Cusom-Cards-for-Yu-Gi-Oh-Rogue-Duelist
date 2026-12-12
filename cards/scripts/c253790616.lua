@@ -12,10 +12,10 @@ function s.initial_effect(c)
 	e1:SetOperation(s.activate)
 	c:RegisterEffect(e1)
 end
-s.listed_series={0x586}
+s.listed_series={0xA24}
 function s.filter1(c,e,tp)
 	local code=c:GetCode()
-	return c:IsFaceup() and c:IsCode(253790611,253790612,253790613,253790614,253790615,253790620,253790621,253790626)
+	return c:IsFaceup() and c:IsSetCard(0xA24)
 		and Duel.IsExistingMatchingCard(s.filter2,tp,LOCATION_EXTRA,0,1,nil,code,e,tp)
 end
 function s.filter2(c,code,e,tp)

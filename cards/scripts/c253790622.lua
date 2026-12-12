@@ -84,7 +84,7 @@ function s.stop(e,tp,eg,ep,ev,re,r,rp)
 end
 --special summon
 function s.filter(c,e,tp)
-	return c:IsCode(53790620) and c:IsCanBeSpecialSummoned(e,0,tp,true,false)
+	return c:IsCode(253790620) and c:IsCanBeSpecialSummoned(e,0,tp,true,false)
 end
 function s.sptg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.GetLocationCount(tp,LOCATION_MZONE)>0

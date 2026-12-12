@@ -30,12 +30,12 @@ function s.initial_effect(c)
 	c:RegisterEffect(e2)
 	Duel.AddCustomActivityCounter(id,ACTIVITY_CHAIN,s.chainfilter)
 end
-s.listed_series={0x586,0x587}
+s.listed_series={0xA24,0x587}
 function s.chainfilter(re,tp,cid)
-	return re:GetHandler():IsCode(253790611,253790612,253790613,253790614,253790615,253790616,253790617,253790618,253790619,253790620,253790621,253790622,253790623,253790624,253790625,253790626,253790627,253790628)
+	return re:GetHandler():IsSetCard(0xA24) or re:GetHandler():IsCode(253790616,253791624)
 end
 function s.filter(c)
-	return c:IsCode(253790611,253790612,253790614,253790615,253790625,253790626,253790628) and not c:IsCode(id) and c:IsAbleToHand()
+	return c:IsSetCard(0xA24) and not c:IsCode(id) and c:IsAbleToHand()
 end
 function s.target(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.filter,tp,LOCATION_DECK,0,1,nil) end
@@ -50,7 +50,7 @@ function s.operation(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 function s.cfilter(c)
-	return c:IsSetCard(0x586) and c:IsMonster()
+	return c:IsSetCard(0xA24) and c:IsMonster()
 end
 function s.spcon(e,tp,eg,ep,ev,re,r,rp)
 	return Duel.GetFieldGroupCount(tp,LOCATION_MZONE,0)>0
@@ -68,7 +68,7 @@ function s.spcost(e,tp,eg,ep,ev,re,r,rp,chk)
 	Duel.RegisterEffect(e1,tp)
 end
 function s.aclimit(e,re,tp)
-	return not re:GetHandler():IsCode(253790611,253790612,253790613,253790614,253790615,253790616,253790617,253790618,253790619,253790620,253790621,253790622,253790623,253790624,253790625,253790626,253790627,253790628)
+	return not re:GetHandler():IsCode(253790616,253790624) or re:GetHandler():IsSetCard(0xA24)
 end
 function s.sptg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.GetLocationCount(tp,LOCATION_MZONE)>0

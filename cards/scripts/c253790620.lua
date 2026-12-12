@@ -15,7 +15,7 @@ function s.initial_effect(c)
 	e2:SetCode(EFFECT_PIERCE)
 	e2:SetRange(LOCATION_MZONE)
 	e2:SetTargetRange(LOCATION_MZONE,0)
-	e2:SetTarget(aux.TargetBoolFunction(Card.IsCode,253790611,253790612,253790613,253790614,253790615,253790617,253790618,253790619,253790620,253790621,253790622,253790623,253790625,253790626,253790627))
+	e2:SetTarget(aux.TargetBoolFunction(Card.IsSetCard,0xA24))
 	c:RegisterEffect(e2)
 	--double pierce damage
 	local e3=Effect.CreateEffect(c)
@@ -40,7 +40,7 @@ s.listed_names={253790614}
 --double pierce damage
 function s.damcon(e,tp,eg,ep,ev,re,r,rp)
 	local tc=eg:GetFirst()
-	return ep~=tp and tc:IsCode(253790611,253790612,253790613,253790614,253790615,253790617,253790618,253790619,253790620,253790621,253790622,253790623,253790625,253790626,253790627) and tc:GetBattleTarget()~=nil and tc:GetBattleTarget():IsDefensePos()
+	return ep~=tp and tc:IsSetCard(0xA24) and tc:GetBattleTarget()~=nil and tc:GetBattleTarget():IsDefensePos()
 end
 function s.damop(e,tp,eg,ep,ev,re,r,rp)
 	Duel.ChangeBattleDamage(ep,ev*2)

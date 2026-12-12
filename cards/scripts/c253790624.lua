@@ -15,7 +15,7 @@ end
 s.listed_series={0x586,0x587}
 --add to hand
 function s.filter1(c)
-	return c:IsCode(253790611,253790612,253790613,253790614,253790615,253790617,253790618,253790619,253790620,253790621,253790622,253790623,253790625,253790626,253790627) and c:IsType(TYPE_MONSTER) and c:IsAbleToHand()
+	return c:IsSetCard(0xA24) and c:IsType(TYPE_MONSTER) and c:IsAbleToHand()
 end
 function s.filter2(c)
 	return c:IsCode(253790616) and c:IsType(TYPE_QUICKPLAY) and c:IsAbleToHand()

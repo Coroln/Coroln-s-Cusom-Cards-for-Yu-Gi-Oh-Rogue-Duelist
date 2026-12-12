@@ -22,7 +22,7 @@ function s.initial_effect(c)
 	e2:SetOperation(s.tgop2)
 	c:RegisterEffect(e2)
 end
-s.listed_series={0x586,0x587}
+s.listed_series={0xA24,0x587}
 --search "Upgrade"
 function s.cost(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return true end
@@ -45,7 +45,7 @@ function s.tgop1(e,tp,eg,ep,ev,re,r,rp)
 end
 --search a "Mechasect" monster
 function s.thfilter2(c)
-	return c:IsCode(253790612,253790613,253790614,253790615,253790625,253790626) and c:IsMonster() and not c:IsCode(id) and c:IsAbleToHand()
+	return c:IsSetCard(0xA24) and c:IsMonster() and not c:IsCode(id) and c:IsAbleToHand()
 end
 function s.thtg2(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.thfilter2,tp,LOCATION_DECK,0,1,nil) end

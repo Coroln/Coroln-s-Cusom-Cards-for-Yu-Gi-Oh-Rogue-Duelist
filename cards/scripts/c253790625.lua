@@ -26,7 +26,7 @@ function s.initial_effect(c)
 end
 --equip
 function s.filter(c)
-	return c:IsFaceup() and c:IsCode(253790611,253790612,253790613,253790614,253790615,253790617,253790618,253790619,253790620,253790621,253790622,253790623,253790625,253790626,253790627) and c:IsMonster()
+	return c:IsFaceup() and c:IsSetCard(0xA24) and c:IsMonster()
 end
 function s.eqtg(e,tp,eg,ep,ev,re,r,rp,chk,chkc)
 	if chkc then return chkc:IsLocation(LOCATION_MZONE) and chkc:IsControler(tp) and s.filter(chkc) end
@@ -70,7 +70,7 @@ function s.spcon(e,tp,eg,ep,ev,re,r,rp)
 	return c:IsReason(REASON_LOST_TARGET) and c:GetPreviousControler()==tp and ec:IsReason(REASON_DESTROY) and ec:GetReasonPlayer()~=tp
 end
 function s.spfilter(c,e,tp)
-	return c:IsCode(253790611,253790612,253790613,253790614,253790615,253790625,253790626) and c:IsMonster() and c:IsCanBeSpecialSummoned(e,0,tp,tp,false,false)
+	return c:IsSetCard(0xA24) and c:IsMonster() and c:IsCanBeSpecialSummoned(e,0,tp,tp,false,false)
 end
 function s.sptg(e,tp,eg,ep,ev,re,r,rp,chk,chkc)
 	if chkc then return chkc:IsControler(tp) and chkc:IsLocation(LOCATION_GRAVE) and s.spfilter(chkc,e,tp) end

@@ -49,7 +49,6 @@ function s.initial_effect(c)
 	c:RegisterEffect(e6)
 end
 s.listed_names={253790621}
-s.listed_series={0x587}
 --immune
 function s.efilter(e,te)
 	return te:IsActiveType(TYPE_MONSTER) and te:GetOwnerPlayer()~=e:GetHandlerPlayer()

@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Coroln's Custom Cards",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "author": "Coroln",
   "id": "ccc",
   "icon": "icon.png",
@@ -38,6 +38,15 @@
         "Added a f*ck ton of HEROs",
         "Added a Start Relic for Jaden Yuki (may change in the future because op :D )"
       ]
+    },
+    {
+      "version": "1.0.9",
+      "date": "2026-12-12",
+      "notes": [
+        "Added some more \"HERO\" card that i couldn't previously",
+        "Added \"Mechasect\" setcode back into the lua code (is annoying how archetypes are handled sometimes in this Modmaker)"
+      ]
     }
-  ]
+  ],
+  "updateUrl": "https://github.com/Coroln/Coroln-s-Cusom-Cards-for-Yu-Gi-Oh-Rogue-Duelist"
 }

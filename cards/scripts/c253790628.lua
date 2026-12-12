@@ -25,7 +25,7 @@ end
 s.listed_series={0x586,0x587}
 --Special Summon
 function s.filter(c,e,tp)
-	return c:IsCode(253790611,253790612,253790613,253790614,253790615,253790625,253790626) and c:IsMonster() and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
+	return c:IsSetCard(0xA24) and c:IsMonster() and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
 end
 function s.target(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.GetLocationCount(tp,LOCATION_MZONE)>0
