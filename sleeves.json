@@ -1,0 +1,14 @@
+{
+  "add": [
+    {
+      "rule": {
+        "kind": "default"
+      },
+      "image": "assets/sleeves/sleeve.png",
+      "name": "Apophis",
+      "id": "apophis",
+      "tier": "silver",
+      "text": "have Coroln's Custom Cards Installed"
+    }
+  ]
+}

@@ -1,0 +1,1966 @@
+{
+  "add": [
+    {
+      "type": "Effect Monster",
+      "race": "Machine",
+      "attribute": "FIRE",
+      "level": 4,
+      "atk": 1700,
+      "defense": 800,
+      "id": 253790611,
+      "name": "Mechasect - Fire Scarab",
+      "desc": "If this card is Special Summoned: You can add 1 \"Upgrade\" Quick-Play Spell from your Deck to your hand. If this card is sent to the GY: You can add 1 \"Mechasect\" monster from your Deck to your hand, except \"Mechasect - Fire Scarab\". You can only use 1 effect of \"Mechasect - Fire Scarab\" per turn, and only once that turn.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Common"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Machine",
+      "attribute": "WATER",
+      "level": 4,
+      "atk": 1500,
+      "defense": 1000,
+      "id": 253790612,
+      "name": "Mechasect - Water Spider",
+      "desc": "If this card is Summoned: You can Special Summon 1 Level 4 or lower machine monster from your GY, except \"Mechasect - Water Spider\". If this card is sent from the field to the GY by a Spell/Trap effect: You can target 1 \"Mechasect\" monster in your GY, except \"Mechasect - Water Spider\"; Special Summon it in Defense Position. You can only use this effect of \"Mechasect - Water Spider\" once per turn.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Common"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Quick-Play",
+      "id": 253790616,
+      "name": "Upgrade",
+      "desc": "Send 1 face-up \"Mechasect\" monster you control to the GY, Special Summon 1 \"Mechasect\" Fusion Monster from your Extra Deck that mentions the sent monster.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Machine",
+      "level": 8,
+      "atk": 2600,
+      "defense": 2000,
+      "id": 253790617,
+      "name": "Mechasect - Inferno Scarab",
+      "attribute": "FIRE",
+      "desc": "Must be Special Summoned with \"Upgrade\" by sending \"Mechasect - Fire Scarab\" to the GY, and cannot be Special Summoned by other ways. Any card sent to your opponent's GY is banished instead. Once per turn, if your opponent adds a card(s) from their Deck to their hand (except during the Draw Phase or the Damage Step): You can banish 1 random card from your opponent's hand.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Machine",
+      "attribute": "WATER",
+      "level": 8,
+      "atk": 3000,
+      "defense": 2500,
+      "id": 253790618,
+      "name": "Mechasect - Tsunami Spider",
+      "desc": "Must be Special Summoned with \"Upgrade\" by sending \"Mechasect - Water Spider\" to the GY, and cannot be Special Summoned by other ways. If this card is Special Summoned: Destroy all Spell/Traps your opponent controls, and if you do, all monsters they control lose 400 ATK. If this card is sent from the field to the GY: You can target 1 Spell/Trap in either player's GY; set it to your field. You can only use this effect of \"Mechasect - Tsunami Spider\" once per turn.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Machine",
+      "attribute": "LIGHT",
+      "level": 4,
+      "atk": 1600,
+      "defense": 2000,
+      "id": 253790613,
+      "name": "Mechasect - Electric Bee",
+      "desc": "If this card is Normal or Special Summoned: You can add 1 \"Mechasect\" card from your Deck to your hand, except \"Mechasect - Electric Bee\". If you control a \"Mechasect\" monster, while this card is in the GY: You can Special Summon this card from your GY in Defense Position. You cannot activate cards or effects the turn you activated this effect, except \"Mechasect\" or \"Upgrade\" cards and effects. You can only use 1 effect of \"Mechasect - Electric Bee\" per turn, and only once that turn.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Common"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Machine",
+      "attribute": "DARK",
+      "level": 4,
+      "atk": 1600,
+      "defense": 1500,
+      "id": 253790614,
+      "name": "Mechasect - Poison Beetle",
+      "desc": "If this card is Summoned: You can Special Summon 1 Level 5 or lower machine monster from your hand, except \"Mechasect - Poisen Beetle\". If this card is sent from the field to the GY: You can add 1 \"Mechasect\" monster from your Deck to your hand, except \"Mechasect - Poisen Beetle\". You can only activate this effect of \"Mechasect - Poisen Beetle\" once per turn.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Common"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Machine",
+      "attribute": "WIND",
+      "level": 4,
+      "atk": 1800,
+      "defense": 1400,
+      "id": 253790615,
+      "name": "Mechasect - Wind Mantis",
+      "desc": "Once per turn: You can target 1 \"Mechasect\" monster you control or in your GY, except \"Mechasect - Wind Mantis\"; this cards name becomes the name of the target until the end of this turn. At the start of the Damage Step, if this card battles: You can shuffle this card into the Deck; Special Summon 1 \"Mechasect\" monster from your Deck, except \"Mechasect - Wind Mantis\", also you cannot Special Summon monsters for the rest of this turn, except Machine monsters.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Common"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Machine",
+      "attribute": "LIGHT",
+      "level": 8,
+      "atk": 2700,
+      "defense": 3000,
+      "id": 253790619,
+      "name": "Mechasect - Thunder Bee",
+      "desc": "Must be Special Summoned with \"Upgrade\" by sending \"Mechasect - Electric Bee\" to the GY, and cannot be Special Summoned by other ways. This card gains 300 ATK for each Special Summoned monster your opponent controls. Each face-up monster your opponent controls loses 100 ATK/DEF x its own Level/Rank/Link Raiting.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Machine",
+      "attribute": "DARK",
+      "level": 8,
+      "atk": 2900,
+      "defense": 2500,
+      "id": 253790620,
+      "name": "Mechasect - Acid Beetle",
+      "desc": "Must be Special Summoned with \"Upgrade\" by sending \"Mechasect - Poison Beetle\" to the GY, and cannot be Special Summoned by other ways. If a \"Mechasect\" monster you control attacks a Defense Position monster, inflict double piercing battle damage. If this card is sent from the field to the GY: You can target 1 card on the field; destroy it.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Machine",
+      "attribute": "WIND",
+      "level": 8,
+      "atk": 2550,
+      "defense": 2200,
+      "id": 253790621,
+      "name": "Mechasect - Storm Mantis",
+      "desc": "Must be Special Summoned with \"Upgrade\" by sending \"Mechasect - Wind Mantis\" to the GY, and cannot be Special Summoned by other ways. Cannot be destroyed by battle. Your opponent can attack with only 1 monster during each Battle Phase. Once per turn: You can place 1 Spell from your GY on either the top or bottom of the Deck; 1 face-up monster your opponent controls loses 2000 ATK/DEF until the end of your opponent's next turn, then if you placed \"Upgrade\", you can draw 1 card.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Machine",
+      "attribute": "DARK",
+      "level": 10,
+      "atk": 3200,
+      "defense": 2800,
+      "id": 253790622,
+      "name": "Mechasect - Toxic Beetle",
+      "desc": "Must be Special Summoned with \"Upgrade\" by sending \"Mechasect - Acid Beetle\" to the GY, and cannot be Special Summoned by other ways. Unaffected by your opponent's monster effects. Once per turn: You can target 1 monster your opponent controls; banish that target, and if it was face-up, inflict damage to your opponent equal to the ATK it had on the field. You can only use the following effects of \"Mechasect - Toxic Beetle\" once per turn. During your Main Phase: You can look at the top 5 cards of your opponent's Deck, then place them on the top of the Deck in any order. If this card leaves the field: You can Special Summon 1 \"Mechasect - Acid Beetle\" from your GY, ignoring it's Summoning condition, then inflict 1000 damage to your opponent.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Machine",
+      "attribute": "WIND",
+      "level": 10,
+      "atk": 3000,
+      "defense": 2700,
+      "id": 253790623,
+      "name": "Mechasect - Hurrican Mantis",
+      "desc": "Must be Special Summoned with \"Upgrade\" by sending \"Mechasect - Storm Mantis\" to the GY, and cannot be Special Summoned by other ways. Unaffected by your opponent's monster effects. This card can make a second attack during each Battle Phase. When a monster(s) you control is targeted for an attack or by an opponent's card effect (except during the Damage Step): You can destroy all cards your opponent controls. If this card leaves the field: You can set 1 \"Upgrade\" Spell from your Deck, and if it is a Quick-Play Spell, it can be activated this turn. You can only use this effect of \"Mechasect - Hurrican Mantis\" once per turn.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "id": 253790624,
+      "name": "Upgrade Recycling!",
+      "desc": "Target 1 \"Mechasect\" monster and 1 \"Upgrade\" Quick-Play Spell in your GY; add them to your hand.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Common"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Machine",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1000,
+      "defense": 0,
+      "id": 253790625,
+      "name": "Mechanical Insectoid",
+      "desc": "(This card is always treated as a \"Mechasect\" card.)\nYou can target 1 \"Mechasect\" monster you control; equip this monster from your hand or your side of the field to that target. It gains 1000 ATK. When this card you control is sent to your GY because the equipped monster was destroyed by your opponent's card (either by battle or card effect): You can target 1 \"Mechasect\" monster in your GY; Special Summon that target.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Common"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Machine",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1700,
+      "defense": 1000,
+      "id": 253790626,
+      "name": "Mechasect - Dragonfly Gettling",
+      "desc": "If this card is Summoned: You can discard 1 card; either add to your Hand or Special Summon 1 \"Mechasect\" monster from your Deck, except \"Mechasect - Dragonfly Gattling\", also you cannot Special Summon Monsters for the rest of the Turn, except Machine Monster. You can use this effect of \"Mechasect - Dragonfly Gattling\" only once per turn. During your Main Phase, you can Normal Summon 1 \"Mechasect\" monster in addition to your Normal Summon/Set. (You can only gain this effect once per turn.)",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Secret Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Super Rare"
+        }
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Machine",
+      "attribute": "EARTH",
+      "level": 8,
+      "atk": 2700,
+      "defense": 2000,
+      "id": 253790627,
+      "name": "Mechasect - Air Rider Dragonfly",
+      "desc": "Must be Special Summoned with \"Upgrade\" by sending \"Mechasect - Dragonfly Gettling\" to the GY, and cannot be Special Summoned by other ways. Once per turn, during your Main Phase: You can destroy 1 monster your opponent controls, and if you do, inflict damage to your opponent equal to that monster's original ATK. Neither player can Special Summon monsters, except Machine monsters.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Secret Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Super Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Field",
+      "id": 253790628,
+      "name": "Mechasect - Recruitment Sanctum",
+      "desc": "Special Summon 1 \"Mechasect\" monster from your Deck. Once per turn, you can shuffle 1 \"Upgrade\" Spell from your GY into you Deck, then Draw 1 card. You can activate \"Mechasect - Recruitment Sanctum\" only once per turn.",
+      "packs": [
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 89943723,
+      "name": "Elemental HERO Neos",
+      "type": "Normal Monster",
+      "race": "Warrior",
+      "attribute": "LIGHT",
+      "level": 7,
+      "atk": 2500,
+      "defense": 2000,
+      "desc": "A new Elemental HERO has arrived from Neo-Space! When he initiates a Contact Fusion with a Neo-Spacian his unknown powers are unleashed.",
+      "data": {
+        "type": 17,
+        "race": "1",
+        "attribute": 16,
+        "setcodes": [
+          12296,
+          9
+        ]
+      }
+    },
+    {
+      "id": 20721928,
+      "name": "Elemental HERO Sparkman",
+      "type": "Normal Monster",
+      "race": "Warrior",
+      "attribute": "LIGHT",
+      "level": 4,
+      "atk": 1600,
+      "defense": 1400,
+      "desc": "An Elemental HERO and a warrior of light who proficiently wields many kinds of armaments. His Static Shockwave cuts off the path of villainy.",
+      "data": {
+        "type": 17,
+        "race": "1",
+        "attribute": 16,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 84327329,
+      "name": "Elemental HERO Clayman",
+      "type": "Normal Monster",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 800,
+      "defense": 2000,
+      "desc": "An Elemental HERO with a clay body built-to-last. He'll preserve his Elemental HERO colleagues at any cost.",
+      "data": {
+        "type": 17,
+        "race": "1",
+        "attribute": 1,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 58932615,
+      "name": "Elemental HERO Burstinatrix",
+      "type": "Normal Monster",
+      "race": "Warrior",
+      "attribute": "FIRE",
+      "level": 3,
+      "atk": 1200,
+      "defense": 800,
+      "desc": "A flame manipulator who was the first Elemental HERO woman. Her Burstfire burns away villainy.",
+      "data": {
+        "type": 17,
+        "race": "1",
+        "attribute": 4,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 21844576,
+      "name": "Elemental HERO Avian",
+      "type": "Normal Monster",
+      "race": "Warrior",
+      "attribute": "WIND",
+      "level": 3,
+      "atk": 1000,
+      "defense": 1000,
+      "desc": "A winged Elemental HERO who wheels through the sky and manipulates the wind. His signature move, Featherbreak, gives villainy a blow from sky-high.",
+      "data": {
+        "type": 17,
+        "race": "1",
+        "attribute": 8,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 59793705,
+      "name": "Elemental HERO Bladedge",
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "level": 7,
+      "atk": 2600,
+      "defense": 1800,
+      "desc": "If this card attacks a Defense Position monster, inflict piercing battle damage.",
+      "data": {
+        "type": 33,
+        "race": "1",
+        "attribute": 1,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 51085303,
+      "name": "Elemental HERO Poison Rose",
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 6,
+      "atk": 1900,
+      "defense": 2000,
+      "desc": "Cannot be Normal Summoned or Set. Must be Special Summoned with \"Rose Bud\" and cannot be Special Summoned by other ways. Each time this card inflicts Battle Damage to your opponent: It gains 200 ATK and loses 200 DEF. Your opponent can only target \"Elemental HERO Poison Rose\" for attacks.",
+      "data": {
+        "type": 33554465,
+        "race": "1024",
+        "attribute": 1,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 89252153,
+      "name": "Elemental HERO Necroshade",
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "DARK",
+      "level": 5,
+      "atk": 1600,
+      "defense": 1800,
+      "desc": "Once, while this card is in the GY, you can Normal Summon 1 Level 5 or higher \"Elemental HERO\" monster without Tributing.",
+      "strings": [
+        "Effect of \"Elemental HERO Necroshade\""
+      ],
+      "data": {
+        "type": 33,
+        "race": "1",
+        "attribute": 32,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 80908502,
+      "name": "Elemental HERO Captain Gold",
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "LIGHT",
+      "level": 4,
+      "atk": 2100,
+      "defense": 800,
+      "desc": "You can discard this card to the Graveyard; add 1 \"Skyscraper\" from your Deck to your hand. If \"Skyscraper\" is not face-up on the field, destroy this card.",
+      "strings": [
+        "Search"
+      ],
+      "data": {
+        "type": 33,
+        "race": "1",
+        "attribute": 16,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 69884162,
+      "name": "Elemental HERO Neos Alius",
+      "type": "Gemini Monster",
+      "race": "Warrior",
+      "attribute": "LIGHT",
+      "level": 4,
+      "atk": 1900,
+      "defense": 1300,
+      "desc": "This card is treated as a Normal Monster while face-up on the field or in the GY. While this card is a Normal Monster on the field, you can Normal Summon it to have it become an Effect Monster with this effect.\r\n● This card's name becomes \"Elemental HERO Neos\" while on the field.",
+      "data": {
+        "type": 2081,
+        "race": "1",
+        "attribute": 16,
+        "setcodes": [
+          12296,
+          9
+        ]
+      }
+    },
+    {
+      "id": 40044918,
+      "name": "Elemental HERO Stratos",
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "WIND",
+      "level": 4,
+      "atk": 1800,
+      "defense": 300,
+      "desc": "When this card is Normal or Special Summoned: You can activate 1 of these effects.\r\n● Destroy Spells/Traps on the field, up to the number of \"HERO\" monsters you control, except this card.\r\n● Add 1 \"HERO\" monster from your Deck to your hand.",
+      "strings": [
+        "Activate 1 of these effects",
+        "Destroy Spells/Traps on the field",
+        "Add 1 \"HERO\" monster from your Deck to your hand"
+      ],
+      "data": {
+        "type": 33,
+        "race": "1",
+        "attribute": 8,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 89312388,
+      "name": "Elemental HERO Prisma",
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "LIGHT",
+      "level": 4,
+      "atk": 1700,
+      "defense": 1100,
+      "desc": "Once per turn: You can reveal 1 Fusion Monster from your Extra Deck, then send 1 of the Fusion Materials whose name is specifically listed on that card from your Deck to the Graveyard; this card's name becomes the sent monster's until the End Phase.",
+      "strings": [
+        "Change name"
+      ],
+      "data": {
+        "type": 33,
+        "race": "1",
+        "attribute": 16,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 98266377,
+      "name": "Elemental HERO Heat",
+      "type": "Effect Monster",
+      "race": "Pyro",
+      "attribute": "FIRE",
+      "level": 4,
+      "atk": 1600,
+      "defense": 1200,
+      "desc": "This card gains 200 ATK for each \"Elemental HERO\" monster you control.",
+      "data": {
+        "type": 33,
+        "race": "128",
+        "attribute": 4,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 86188410,
+      "name": "Elemental HERO Wildheart",
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1500,
+      "defense": 1600,
+      "desc": "Unaffected by Trap effects.",
+      "data": {
+        "type": 33,
+        "race": "1",
+        "attribute": 1,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 95362816,
+      "name": "Elemental HERO Lady Heat",
+      "type": "Effect Monster",
+      "race": "Pyro",
+      "attribute": "FIRE",
+      "level": 4,
+      "atk": 1300,
+      "defense": 1000,
+      "desc": "During each of your End Phases: Inflict 200 damage to your opponent for each face-up \"Elemental HERO\" monster you control.",
+      "data": {
+        "type": 33,
+        "race": "128",
+        "attribute": 4,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 63060238,
+      "name": "Elemental HERO Blazeman",
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "FIRE",
+      "level": 4,
+      "atk": 1200,
+      "defense": 1800,
+      "desc": "If this card is Normal or Special Summoned: You can add 1 \"Polymerization\" from your Deck to your hand. During your Main Phase: You can activate this effect; you cannot Special Summon monsters for the rest of this turn, except Fusion Monsters, also send 1 \"Elemental HERO\" monster from your Deck to the GY, except \"Elemental HERO Blazeman\", and if you do, this card's Attribute and ATK/DEF become the same as the monster sent to the GY, until the end of this turn. You can only use 1 \"Elemental HERO Blazeman\" effect per turn, and only once that turn.",
+      "strings": [
+        "Add card",
+        "Affected by \"Elemental HERO Blazeman\": cannot Special Summon, except Fusion Monsters"
+      ],
+      "data": {
+        "type": 33,
+        "race": "1",
+        "attribute": 4,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 9327502,
+      "name": "Elemental HERO Voltic",
+      "type": "Effect Monster",
+      "race": "Thunder",
+      "attribute": "LIGHT",
+      "level": 4,
+      "atk": 1000,
+      "defense": 1500,
+      "desc": "When this card inflicts battle damage to your opponent: You can target 1 of your banished \"Elemental HERO\" monsters; Special Summon that target.",
+      "strings": [
+        "Special Summon"
+      ],
+      "data": {
+        "type": 33,
+        "race": "4096",
+        "attribute": 16,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 50720316,
+      "name": "Elemental HERO Shadow Mist",
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "DARK",
+      "level": 4,
+      "atk": 1000,
+      "defense": 1500,
+      "desc": "If this card is Special Summoned: You can add 1 \"Change\" Quick-Play Spell Card from your Deck to your hand. If this card is sent to the GY: You can add 1 \"HERO\" monster from your Deck to your hand, except \"Elemental HERO Shadow Mist\". You can only use 1 \"Elemental HERO Shadow Mist\" effect per turn, and only once that turn.",
+      "strings": [
+        "Add 1 \"Change\" Quick-Play Spell Card",
+        "Add 1 \"HERO\" monster"
+      ],
+      "data": {
+        "type": 33,
+        "race": "1",
+        "attribute": 32,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 79979666,
+      "name": "Elemental HERO Bubbleman",
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "WATER",
+      "level": 4,
+      "atk": 800,
+      "defense": 1200,
+      "desc": "If this is the only card in your hand, you can Special Summon it (from your hand). When this card is Summoned: You can draw 2 cards. You must control no other cards and have no cards in your hand to activate and to resolve this effect.",
+      "strings": [
+        "Special Summon",
+        "Draw card"
+      ],
+      "data": {
+        "type": 33,
+        "race": "1",
+        "attribute": 2,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 6480253,
+      "name": "Wroughtweiler",
+      "type": "Effect Monster",
+      "race": "Machine",
+      "attribute": "EARTH",
+      "level": 3,
+      "atk": 800,
+      "defense": 1200,
+      "desc": "If this card is destroyed by battle and sent to the GY: Target 1 \"Elemental HERO\" card and 1 \"Polymerization\" in your GY; add them to your hand.",
+      "strings": [
+        "Add to hand"
+      ],
+      "data": {
+        "type": 33,
+        "race": "32",
+        "attribute": 1
+      }
+    },
+    {
+      "id": 62107981,
+      "name": "Elemental HERO Knospe",
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 3,
+      "atk": 600,
+      "defense": 1000,
+      "desc": "Each time this card inflicts Battle Damage to your opponent: It gains 100 ATK and loses 100 DEF. While you control another face-up \"Elemental HERO\" monster, your opponent cannot target this card for an attack, and this card can attack your opponent directly.",
+      "data": {
+        "type": 33,
+        "race": "1024",
+        "attribute": 1,
+        "setcodes": [
+          12296
+        ]
+      }
+    },
+    {
+      "id": 213326,
+      "name": "E - Emergency Call",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Add 1 \"Elemental HERO\" monster from your Deck to your hand.",
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 8949584,
+      "name": "A Hero Lives",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "If you control no face-up monsters: Pay half your LP; Special Summon 1 Level 4 or lower \"Elemental HERO\" monster from your Deck.",
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 10186633,
+      "name": "EN Shuffle",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Shuffle 1 \"Elemental HERO\" or \"Neo-Spacian\" monster you control into the Deck, and if you do, Special Summon 1 \"Elemental HERO\" or \"Neo-Spacian\" monster with a different name from your Deck. You can banish this card from your GY; shuffle from your GY into the Deck, either 1 \"Elemental HERO\" monster and 1 \"Neo-Spacian\" monster, OR 1 \"Elemental HERO Neos\", then draw 1 card. You can only use each effect of \"EN Shuffle\" once per turn.",
+      "strings": [
+        "Special Summon",
+        "Shuffle then draw"
+      ],
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 14088859,
+      "name": "Neos Fusion",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Special Summon 1 Fusion Monster from your Extra Deck that lists exactly 2 monsters as material, including \"Elemental HERO Neos\", by sending those monsters from your hand, Deck, or field, ignoring its Summoning conditions. For the rest of this turn after this card resolves, you cannot Special Summon monsters. If a Fusion Monster(s) you control that lists \"Elemental HERO Neos\" as material would be destroyed by battle or card effect, or shuffled into the Extra Deck by its own effect, you can banish this card from your GY instead.",
+      "strings": [
+        "Banish \"Neos Fusion\" instead?",
+        "Affected by \"Neos Fusion\": cannot Special Summon monsters"
+      ],
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          9,
+          70
+        ]
+      }
+    },
+    {
+      "id": 19394153,
+      "name": "Feather Shot",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Target 1 face-up \"Elemental HERO Avian\" you control; during this turn, that target can attack a number of times equal to the number of monsters you control when this card resolves, but cannot attack directly, and other monsters you control cannot attack this turn.",
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 25090294,
+      "name": "Rose Bud",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Tribute 1 \"Elemental HERO Knospe\"; Special Summon 1 \"Elemental HERO Poison Rose\" from your hand or Deck.",
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 27191436,
+      "name": "Burst Return",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "If you control a face-up \"Elemental HERO Burstinatrix\": Return all face-up \"Elemental HERO\" monsters on the field to the hand, except \"Elemental HERO Burstinatrix\".",
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 37318031,
+      "name": "R - Righteous Justice",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Destroy Spells/Traps on the field equal to the number of \"Elemental HERO\" cards you control.",
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 45906428,
+      "name": "Miracle Fusion",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Fusion Summon 1 \"Elemental HERO\" Fusion Monster from your Extra Deck, by banishing Fusion Materials mentioned on it from your field or GY.",
+      "strings": [
+        "Fusion Summon"
+      ],
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          70
+        ]
+      }
+    },
+    {
+      "id": 52098461,
+      "name": "Wrath of Neos",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Target 1 \"Elemental HERO Neos\" in your Monster Zone; shuffle that \"Elemental HERO Neos\" into the Deck, and if you do, destroy all cards on the field.",
+      "strings": [
+        "Shuffle and destroy"
+      ],
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          9
+        ]
+      }
+    },
+    {
+      "id": 54283059,
+      "name": "Parallel World Fusion",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Fusion Summon 1 \"Elemental HERO\" Fusion Monster from your Extra Deck, by shuffling your banished Fusion Materials listed on it into your Deck. You cannot Special Summon monsters except by this card's effect, during the turn you activate this card.",
+      "strings": [
+        "Affected by \"Parallel World Fusion\": cannot Special Summon",
+        "Affected by \"Parallel World Fusion\": cannot Special Summon"
+      ],
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          70
+        ]
+      }
+    },
+    {
+      "id": 63703130,
+      "name": "O - Oversoul",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Target 1 \"Elemental HERO\" Normal Monster in your GY; Special Summon that target.",
+      "strings": [
+        "Special Summon"
+      ],
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 75141056,
+      "name": "Hero Mask",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Target 1 face-up monster you control; send 1 \"Elemental HERO\" monster from your Deck to the Graveyard, and if you do, that target's name becomes the sent monster's name, until the End Phase.",
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 78387742,
+      "name": "Fake Hero",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Special Summon 1 \"Elemental HERO\" monster from your hand, but it cannot attack, also return it to the hand during the End Phase.",
+      "strings": [
+        "Special Summon"
+      ],
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 87819421,
+      "name": "Mask Charge",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Target 1 \"HERO\" monster and 1 \"Change\" Quick-Play Spell Card in your Graveyard; add them to your hand.",
+      "strings": [
+        "Add to Hand"
+      ],
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 21143940,
+      "name": "Mask Change",
+      "type": "Spell Card",
+      "race": "Quick-Play",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Target 1 \"HERO\" monster you control; send it to the GY, also, after that, if it left the field by this effect, Special Summon 1 \"Masked HERO\" monster from your Extra Deck with the same Attribute that the sent monster had when it was on the field (its original Attribute, if face-down).",
+      "strings": [
+        "Special Summon 1 \"Masked HERO\" monster from your Extra Deck"
+      ],
+      "data": {
+        "type": 65538,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          165
+        ]
+      }
+    },
+    {
+      "id": 61968753,
+      "name": "Bubble Shuffle",
+      "type": "Spell Card",
+      "race": "Quick-Play",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Target 1 face-up Attack Position \"Elemental HERO Bubbleman\" you control and 1 face-up Attack Position monster your opponent controls; change both those targets to Defense Position, then Tribute that \"Elemental HERO Bubbleman\", then Special Summon 1 \"Elemental HERO\" monster from your hand.",
+      "data": {
+        "type": 65538,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 80075749,
+      "name": "Bubble Illusion",
+      "type": "Spell Card",
+      "race": "Quick-Play",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "You can only activate this card while there is a face-up \"Elemental HERO Bubbleman\" on your side of the field. During this turn, you can activate 1 Trap Card from your hand.",
+      "strings": [
+        "Activate using \"Bubble Illusion\""
+      ],
+      "data": {
+        "type": 65538,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 84536654,
+      "name": "Form Change",
+      "type": "Spell Card",
+      "race": "Quick-Play",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Target 1 \"HERO\" Fusion Monster you control; return it to the Extra Deck, then Special Summon from your Extra Deck, 1 \"Masked HERO\" monster with the same Level as that monster's original Level, but with a different name. (This Special Summon is treated as a Special Summon with \"Mask Change\".)",
+      "data": {
+        "type": 65538,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          165
+        ]
+      }
+    },
+    {
+      "id": 85787173,
+      "name": "Generation Next",
+      "type": "Spell Card",
+      "race": "Quick-Play",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "If your LP are lower than your opponent's: Add to your hand, or Special Summon, 1 \"Elemental HERO\" monster, \"Kuriboh\" monster, or \"Neo-Spacian\" monster from your Deck or GY, with ATK less than or equal to the difference in LPs, also for the rest of this turn, you cannot activate cards, or the effects of cards, with the same name as that card. You can only activate 1 \"Generation Next\" per turn.",
+      "strings": [
+        "Special Summon the monster?"
+      ],
+      "data": {
+        "type": 65538,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 93600443,
+      "name": "Mask Change II",
+      "type": "Spell Card",
+      "race": "Quick-Play",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Discard 1 card, then target 1 face-up monster you control that has a Level; send it to the GY, also, after that, if it left the field by this effect, Special Summon from your Extra Deck, 1 \"Masked HERO\" monster with the same Attribute, but a higher Level than, the Attribute/Level the monster had when it was on the field (its original Attribute/Level, if face-down). (This is treated as a Special Summon with \"Mask Change\".) You can only activate 1 \"Mask Change II\" per turn.",
+      "data": {
+        "type": 65538,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          165
+        ]
+      }
+    },
+    {
+      "id": 11881272,
+      "name": "Favorite Hero",
+      "type": "Spell Card",
+      "race": "Equip",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Equip only to a Level 5 or higher \"HERO\" monster. If you control a card in your Field Zone, the equipped monster gains ATK equal to its original DEF, also your opponent cannot target it with card effects. At the start of the Battle Phase: You can activate 1 Field Spell directly from your hand or Deck. You can only use this effect of \"Favorite Hero\" once per turn. When the equipped monster attacks and destroys an opponent's monster by battle: You can send this card to the GY; the attacking monster can make a second attack in a row.",
+      "strings": [
+        "Activate 1 Field Spell from your hand or Deck",
+        "The equipped monster can make a second attack in a row"
+      ],
+      "data": {
+        "type": 262146,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          405
+        ]
+      }
+    },
+    {
+      "id": 53586134,
+      "name": "Bubble Blaster",
+      "type": "Spell Card",
+      "race": "Equip",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "You can only equip this card to \"Elemental HERO Bubbleman\". Increase the ATK of the equipped monster by 800 points. If the equipped monster would be destroyed as a result of battle, destroy this card instead, and make the Battle Damage to the controller of the equipped monster 0.",
+      "data": {
+        "type": 262146,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 97362768,
+      "name": "Spark Blaster",
+      "type": "Spell Card",
+      "race": "Equip",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Equip only to \"Elemental HERO Sparkman\". During your Main Phase: You can target 1 face-up monster; change the battle position of that target. After you use this effect 3 times, destroy this card.",
+      "strings": [
+        "Change battle position"
+      ],
+      "data": {
+        "type": 262146,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 42015635,
+      "name": "Neo Space",
+      "type": "Spell Card",
+      "race": "Field",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "\"Elemental HERO Neos\" and all Fusion Monsters that specifically list \"Elemental HERO Neos\" as a Fusion Material gain 500 ATK. Fusion Monsters that specifically list \"Elemental HERO Neos\" as a Fusion Material do not have to activate their effects during the End Phase that shuffle them into the Extra Deck.",
+      "data": {
+        "type": 524290,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          9
+        ]
+      }
+    },
+    {
+      "id": 47596607,
+      "name": "Skyscraper 2 - Hero City",
+      "type": "Spell Card",
+      "race": "Field",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Once per turn, during your Main Phase, if you control this card: You can target 1 \"Elemental HERO\" monster in your GY that was destroyed by battle and sent there; Special Summon that target.",
+      "strings": [
+        "Special Summon 1 \"Elemental HERO\" monster from your GY"
+      ],
+      "data": {
+        "type": 524290,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          246
+        ]
+      }
+    },
+    {
+      "id": 63035430,
+      "name": "Skyscraper",
+      "type": "Spell Card",
+      "race": "Field",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "If an \"Elemental HERO\" monster attacks a monster that has a higher ATK, the attacking monster gains 1000 ATK during damage calculation only.",
+      "data": {
+        "type": 524290,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          246
+        ]
+      }
+    },
+    {
+      "id": 19024706,
+      "name": "Hero Counterattack",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "When an \"Elemental HERO\" monster you control is destroyed by battle: Your opponent chooses 1 random card from your hand, then, if it is an \"Elemental HERO\" monster, you destroy 1 monster your opponent controls, and if you do, Special Summon the chosen monster.",
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 22020907,
+      "name": "Hero Signal",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "When a monster you control is destroyed by battle and sent to the GY: Special Summon 1 Level 4 or lower \"Elemental HERO\" monster from your hand or Deck.",
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 36586443,
+      "name": "Elemental Recharge",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Gain 1000 Life Points for each face-up \"Elemental HERO\" monster you control.",
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 37412656,
+      "name": "Hero Blast",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Target 1 \"Elemental HERO\" Normal Monster in your Graveyard; add that target to your hand, then if your opponent controls any monsters with ATK less than or equal to that target's ATK, destroy 1 of them.",
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 75047173,
+      "name": "Favorite Contact",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Special Summon 1 Fusion Monster from your Extra Deck that mentions a \"HERO\" monster as material, ignoring its Summoning conditions, by placing the Fusion Materials mentioned on it on the bottom of the Deck in any order, from among the monsters in your hand, field, GY, and/or your banished monsters. If you placed \"Elemental HERO Neos\" into the Deck, neither player can return the monster Special Summoned by this effect to the Extra Deck. You can only activate 1 \"Favorite Contact\" per turn.\r\n\r\n* The above text is unofficial and describes the card's functionality in the OCG.",
+      "strings": [
+        "Special Summon 1 Fusion Monster from your Extra Deck that mentions a \"HERO\" monster as material",
+        "Affected by \"Favorite Contact\""
+      ],
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          405
+        ]
+      }
+    },
+    {
+      "id": 84361420,
+      "name": "Edge Hammer",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Tribute 1 \"Elemental HERO Bladedge\" to target 1 monster your opponent controls; destroy that target and inflict damage to your opponent equal to that target's original ATK.",
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0
+      }
+    },
+    {
+      "id": 29343734,
+      "name": "Elemental HERO Electrum",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "LIGHT",
+      "level": 10,
+      "atk": 2900,
+      "defense": 2600,
+      "desc": "\"Elemental HERO Avian\" + \"Elemental HERO Burstinatrix\" + \"Elemental HERO Clayman\" + \"Elemental HERO Bubbleman\"\r\nMust be Fusion Summoned. While face-up on the field, this card is also WIND, WATER, FIRE, and EARTH Attribute. When this card is Fusion Summoned: Shuffle all banished cards into the Deck(s). Gains 300 ATK for each monster your opponent controls with the same Attribute as this card.",
+      "strings": [
+        "Return to deck"
+      ],
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 16,
+        "setcodes": [
+          12296
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 21844576
+        },
+        {
+          "k": "code",
+          "v": 58932615
+        },
+        {
+          "k": "code",
+          "v": 84327329
+        },
+        {
+          "k": "code",
+          "v": 79979666
+        }
+      ]
+    },
+    {
+      "id": 59642500,
+      "name": "Masked HERO Anki",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "DARK",
+      "level": 8,
+      "atk": 2800,
+      "defense": 1200,
+      "desc": "Must be Special Summoned by \"Mask Change\". This card can attack directly, but when it does so using this effect, the battle damage inflicted to your opponent is halved. When this card destroys an opponent's monster by battle and sends it to the GY: You can add 1 \"Change\" Quick-Play Spell Card from your Deck to your hand. You can only use this effect of \"Masked HERO Anki\" once per turn.",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 32,
+        "setcodes": [
+          40968
+        ]
+      }
+    },
+    {
+      "id": 10526791,
+      "name": "Elemental HERO Wildedge",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "level": 8,
+      "atk": 2600,
+      "defense": 2300,
+      "desc": "\"Elemental HERO Wildheart\" + \"Elemental HERO Bladedge\"\nMust be Fusion Summoned and cannot be Special Summoned by other ways. This card can attack every monster your opponent controls (one attack on each monster per Battle Phase).",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 1,
+        "setcodes": [
+          12296
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 86188410
+        },
+        {
+          "k": "code",
+          "v": 59793705
+        }
+      ]
+    },
+    {
+      "id": 60493189,
+      "name": "Elemental HERO Plasma Vice",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "level": 8,
+      "atk": 2600,
+      "defense": 2300,
+      "desc": "\"Elemental HERO Sparkman\" + \"Elemental HERO Bladedge\"\r\nMust be Fusion Summoned. If this card attacks a Defense Position monster, inflict piercing battle damage. You can discard 1 card, then target 1 Attack Position monster your opponent controls; destroy that target.",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 1,
+        "setcodes": [
+          12296
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 20721928
+        },
+        {
+          "k": "code",
+          "v": 59793705
+        }
+      ]
+    },
+    {
+      "id": 85672957,
+      "name": "Masked HERO Atomic",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "FIRE",
+      "level": 8,
+      "atk": 2600,
+      "defense": 2000,
+      "desc": "Must be Special Summoned with \"Mask Change\". The first time this card would be destroyed by battle or card effect each turn, it is not destroyed. You can only use each of the following effects of \"Masked HERO Atomic\" once per turn. If this card is Special Summoned: You can target 1 non-FIRE \"Masked HERO\" monster in your GY or banishment; Special Summon it in Defense Position, ignoring its Summoning conditions. During your End Phase: You can target 1 \"Change\" Quick-Play Spell in your GY; Set it.",
+      "strings": [
+        "Special Summon 1 non-FIRE \"Masked HERO\" monster from your GY or banishment",
+        "Set 1 \"Change\" Quick-Play Spell from your GY"
+      ],
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 4,
+        "setcodes": [
+          40968
+        ]
+      }
+    },
+    {
+      "id": 50608164,
+      "name": "Masked HERO Koga",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "LIGHT",
+      "level": 8,
+      "atk": 2500,
+      "defense": 1800,
+      "desc": "Must be Special Summoned with \"Mask Change\" and cannot be Special Summoned by other ways. This card gains 500 ATK for each monster your opponent controls. Once per turn, during either player's turn: You can banish 1 \"HERO\" monster from your Graveyard, then target 1 face-up monster on the field; that target loses ATK equal to the ATK of the monster banished to activate this effect, until the end of this turn.",
+      "strings": [
+        "Reduce ATK"
+      ],
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 16,
+        "setcodes": [
+          40968
+        ]
+      }
+    },
+    {
+      "id": 68745629,
+      "name": "Elemental HERO Inferno",
+      "type": "Fusion Monster",
+      "race": "Pyro",
+      "attribute": "FIRE",
+      "level": 8,
+      "atk": 2300,
+      "defense": 1600,
+      "desc": "\"Elemental HERO Heat\" + \"Elemental HERO Lady Heat\"\nMust be Fusion Summoned and cannot be Special Summoned by other ways. If this card battles a WATER monster, this card gains 1000 ATK during the Damage Step only.",
+      "data": {
+        "type": 97,
+        "race": "128",
+        "attribute": 4,
+        "setcodes": [
+          12296
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 98266377
+        },
+        {
+          "k": "code",
+          "v": 95362816
+        }
+      ]
+    },
+    {
+      "id": 55615891,
+      "name": "Elemental HERO Wild Wingman",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "level": 8,
+      "atk": 1900,
+      "defense": 2300,
+      "desc": "\"Elemental HERO Wildheart\" + \"Elemental HERO Avian\"\r\nMust be Fusion Summoned. You can discard 1 card, then target 1 Spell/Trap on the field; destroy that target.",
+      "strings": [
+        "Destroy"
+      ],
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 1,
+        "setcodes": [
+          12296,
+          389
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 86188410
+        },
+        {
+          "k": "code",
+          "v": 21844576
+        }
+      ]
+    },
+    {
+      "id": 10920352,
+      "name": "Masked HERO Vapor",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "WATER",
+      "level": 6,
+      "atk": 2400,
+      "defense": 2000,
+      "desc": "Must be Special Summoned with \"Mask Change\". Cannot be destroyed by card effects.",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 2,
+        "setcodes": [
+          40968
+        ]
+      }
+    },
+    {
+      "id": 61204971,
+      "name": "Elemental HERO Thunder Giant",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "LIGHT",
+      "level": 6,
+      "atk": 2400,
+      "defense": 1500,
+      "desc": "\"Elemental HERO Sparkman\" + \"Elemental HERO Clayman\"\r\nMust be Fusion Summoned. Once per turn: You can discard 1 card, then target 1 monster on the field with original ATK less than the ATK of this card; destroy that target.",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 16,
+        "setcodes": [
+          12296
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 20721928
+        },
+        {
+          "k": "code",
+          "v": 84327329
+        }
+      ]
+    },
+    {
+      "id": 58147549,
+      "name": "Masked HERO Goka",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "FIRE",
+      "level": 6,
+      "atk": 2200,
+      "defense": 1800,
+      "desc": "Must be Special Summoned with \"Mask Change\". Gains 100 ATK for each \"HERO\" monster in your GY.",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 4,
+        "setcodes": [
+          40968
+        ]
+      }
+    },
+    {
+      "id": 89870349,
+      "name": "Masked HERO Blast",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "WIND",
+      "level": 6,
+      "atk": 2200,
+      "defense": 1800,
+      "desc": "Must be Special Summoned with \"Mask Change\". If this card is Special Summoned: You can target 1 face-up monster your opponent controls; its ATK becomes half its current ATK. Once per turn (Quick Effect): You can pay 500 LP, then target 1 Spell/Trap your opponent controls; return it to the hand.",
+      "strings": [
+        "Halve ATK",
+        "Return to hand"
+      ],
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 8,
+        "setcodes": [
+          40968
+        ]
+      }
+    },
+    {
+      "id": 41436536,
+      "name": "Elemental HERO Phoenix Enforcer",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "FIRE",
+      "level": 6,
+      "atk": 2100,
+      "defense": 1200,
+      "desc": "\"Elemental HERO Avian\" + \"Elemental HERO Burstinatrix\"\nMust be Fusion Summoned and cannot be Special Summoned by other ways. This card cannot be destroyed by battle.",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 4,
+        "setcodes": [
+          12296
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 21844576
+        },
+        {
+          "k": "code",
+          "v": 58932615
+        }
+      ]
+    },
+    {
+      "id": 47737087,
+      "name": "Elemental HERO Rampart Blaster",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "level": 6,
+      "atk": 2000,
+      "defense": 2500,
+      "desc": "\"Elemental HERO Clayman\" + \"Elemental HERO Burstinatrix\"\r\nMust be Fusion Summoned. This card can attack directly while in Defense Position. If it does, apply its ATK for damage calculation, and its ATK is halved during damage calculation only.",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 1,
+        "setcodes": [
+          12296
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 84327329
+        },
+        {
+          "k": "code",
+          "v": 58932615
+        }
+      ]
+    },
+    {
+      "id": 41517968,
+      "name": "Elemental HERO Darkbright",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "DARK",
+      "level": 6,
+      "atk": 2000,
+      "defense": 1000,
+      "desc": "\"Elemental HERO Sparkman\" + \"Elemental HERO Necroshade\"\r\nMust be Fusion Summoned. If this card attacks a Defense Position monster, inflict piercing battle damage. If this card attacks, change it to Defense Position at the end of the Damage Step. If this card is destroyed: Target 1 monster your opponent controls; destroy that target.",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 32,
+        "setcodes": [
+          12296
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 20721928
+        },
+        {
+          "k": "code",
+          "v": 89252153
+        }
+      ]
+    },
+    {
+      "id": 52031567,
+      "name": "Elemental HERO Mudballman",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "level": 6,
+      "atk": 1900,
+      "defense": 3000,
+      "desc": "\"Elemental HERO Bubbleman\" + \"Elemental HERO Clayman\"\nMust be Fusion Summoned and cannot be Special Summoned by other ways.",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 1,
+        "setcodes": [
+          12296
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 79979666
+        },
+        {
+          "k": "code",
+          "v": 84327329
+        }
+      ]
+    },
+    {
+      "id": 81003500,
+      "name": "Elemental HERO Necroid Shaman",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "DARK",
+      "level": 6,
+      "atk": 1900,
+      "defense": 1800,
+      "desc": "\"Elemental HERO Wildheart\" + \"Elemental HERO Necroshade\"\r\nMust be Fusion Summoned. If this card is Special Summoned: Target 1 monster your opponent controls; destroy that target, then Special Summon 1 monster from your opponent's GY to their field.",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 32,
+        "setcodes": [
+          12296,
+          22
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 86188410
+        },
+        {
+          "k": "code",
+          "v": 89252153
+        }
+      ]
+    },
+    {
+      "id": 81197327,
+      "name": "Elemental HERO Steam Healer",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "WATER",
+      "level": 5,
+      "atk": 1800,
+      "defense": 1000,
+      "desc": "\"Elemental HERO Burstinatrix\" + \"Elemental HERO Bubbleman\"\r\nMust be Fusion Summoned. If this card destroys a monster by battle and sends it to the GY: Gain LP equal to that monster's original ATK in the GY.",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 2,
+        "setcodes": [
+          12296
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 58932615
+        },
+        {
+          "k": "code",
+          "v": 79979666
+        }
+      ]
+    },
+    {
+      "id": 14225239,
+      "name": "Elemental HERO Mariner",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "WATER",
+      "level": 5,
+      "atk": 1400,
+      "defense": 1000,
+      "desc": "\"Elemental HERO Bubbleman\" + \"Elemental HERO Avian\"\r\nMust be Fusion Summoned. While you have any Set card(s) in your Spell & Trap Zone, this card can attack your opponent directly.",
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 2,
+        "setcodes": [
+          12296
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 79979666
+        },
+        {
+          "k": "code",
+          "v": 21844576
+        }
+      ]
+    },
+    {
+      "id": 25366484,
+      "name": "Elemental HERO Shining Flare Wingman",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "LIGHT",
+      "level": 8,
+      "atk": 2500,
+      "defense": 2100,
+      "desc": "\"Elemental HERO Flame Wingman\" + \"Elemental HERO Sparkman\"\r\nMust be Fusion Summoned. Gains 300 ATK for each \"Elemental HERO\" card in your GY. If this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to that monster's original ATK in the GY.",
+      "strings": [
+        "Inflict damage"
+      ],
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 16,
+        "setcodes": [
+          12296,
+          389
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 35809262
+        },
+        {
+          "k": "code",
+          "v": 20721928
+        }
+      ]
+    },
+    {
+      "id": 35809262,
+      "name": "Elemental HERO Flame Wingman",
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "WIND",
+      "level": 6,
+      "atk": 2100,
+      "defense": 1200,
+      "desc": "\"Elemental HERO Avian\" + \"Elemental HERO Burstinatrix\"\r\nMust be Fusion Summoned. If this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to the ATK of the destroyed monster in the GY.",
+      "strings": [
+        "Inflict damage"
+      ],
+      "data": {
+        "type": 97,
+        "race": "1",
+        "attribute": 8,
+        "setcodes": [
+          12296,
+          389
+        ]
+      },
+      "materials": [
+        {
+          "k": "code",
+          "v": 21844576
+        },
+        {
+          "k": "code",
+          "v": 58932615
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "add": [
+    {
+      "name": "Mechanisation",
+      "key": "mechanisation",
+      "price": 100,
+      "tag": "other",
+      "art": "mechanisation.png",
+      "blocks": [
+        {
+          "when": {
+            "k": "turn_start",
+            "whose": "you"
+          },
+          "if": [
+            {
+              "k": "opponent_hand_at_least",
+              "n": 4
+            }
+          ],
+          "do": [
+            {
+              "k": "summon_from_deck",
+              "monster": "Machine"
+            }
+          ]
+        },
+        {
+          "when": {
+            "k": "always"
+          },
+          "do": [
+            {
+              "k": "boost_atk",
+              "monster": "Machine",
+              "n": 500
+            }
+          ]
+        }
+      ],
+      "description": "At the start of your turn: if your opponent has 4 or more cards in their hand, Special Summon 1 random Level 4 or lower Machine monster from your Deck. Machine monsters you control gain 500 ATK.",
+      "unlock": {
+        "metric": "mod: 2 won_as: bandit_keith",
+        "target": 2,
+        "description": "win 2 runs as Bandit Keith",
+        "name": "Upgrades People Upgrades!"
+      }
+    },
+    {
+      "blocks": [
+        {
+          "when": {
+            "k": "turn_start",
+            "whose": "you"
+          },
+          "do": [
+            {
+              "k": "gain_lp",
+              "n": 1000
+            },
+            {
+              "k": "boost_atk",
+              "monster": "any",
+              "n": 200
+            },
+            {
+              "k": "summon_from_deck",
+              "monster": "any"
+            }
+          ]
+        },
+        {
+          "when": {
+            "k": "always"
+          },
+          "do": [
+            {
+              "k": "interest",
+              "n": 10
+            },
+            {
+              "k": "shop_discount",
+              "n": 10
+            }
+          ]
+        },
+        {
+          "when": {
+            "k": "shop_opened"
+          },
+          "do": [
+            {
+              "k": "reset_reroll"
+            }
+          ]
+        }
+      ],
+      "name": "WHY!?",
+      "key": "why",
+      "art": "why.png",
+      "description": "At the start of your turn: gain 1,000 LP, then Monsters you control gain 200 ATK, then Special Summon 1 random Level 4 or lower monster from your Deck. After each victory, earn coins equal to 10% of your held coins. Shop prices are 10% lower. When a shop opens: the next shop reroll costs as little as the first.",
+      "price": 350,
+      "tag": "other"
+    },
+    {
+      "name": "A little HERO",
+      "key": "little_hero",
+      "price": 50,
+      "tag": "offense",
+      "art": "little_hero.png",
+      "blocks": [
+        {
+          "when": {
+            "k": "standby",
+            "whose": "you"
+          },
+          "do": [
+            {
+              "k": "boost_atk",
+              "monster": "Warrior",
+              "n": 100
+            }
+          ]
+        },
+        {
+          "when": {
+            "k": "battle_destroyed",
+            "side": "you"
+          },
+          "if": [
+            {
+              "k": "monsters_at_most",
+              "n": 0
+            },
+            {
+              "k": "once_per_turn"
+            }
+          ],
+          "do": [
+            {
+              "k": "summon_from_deck",
+              "monster": "Warrior"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

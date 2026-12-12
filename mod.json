@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "name": "Coroln's Custom Cards",
+  "version": "1.0.8",
+  "author": "Coroln",
+  "id": "ccc",
+  "icon": "icon.png",
+  "description": "Aims to add many of the Custom cards from https://github.com/Coroln/Custom-cards",
+  "changelog": [
+    {
+      "version": "1.0.5",
+      "date": "2026-12-10",
+      "notes": [
+        "\"Mechasect\" Cards should now work"
+      ]
+    },
+    {
+      "version": "1.0.6",
+      "date": "2026-12-11",
+      "notes": [
+        "fixed some effects of \"Mechasect\" Archetype"
+      ]
+    },
+    {
+      "version": "1.0.7",
+      "date": "2026-12-11",
+      "notes": [
+        "forgot a \")\" in the script of a card xD",
+        "added new relic \"WHY!?\"",
+        "added new sleeve Apophis"
+      ]
+    },
+    {
+      "version": "1.0.8",
+      "date": "2026-12-11",
+      "notes": [
+        "Added Jaden Yuki as Playable Character",
+        "Added a f*ck ton of HEROs",
+        "Added a Start Relic for Jaden Yuki (may change in the future because op :D )"
+      ]
+    }
+  ]
+}

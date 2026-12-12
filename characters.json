@@ -1,0 +1,28 @@
+{
+  "add": [
+    {
+      "name": "Jaden Yuki",
+      "key": "Jaden",
+      "sprite": "characters/Jaden.png",
+      "background": "characters/Jaden-background.png",
+      "race": "Warrior",
+      "theme": "HERO",
+      "bonus": "Get your Game on",
+      "pack": "SUPREME_HERO",
+      "loadout_name": "Supreme HERO",
+      "starting_relic": "little_hero",
+      "starting_packs": [
+        "character",
+        "character",
+        "EN-LOD",
+        "EN-LOD"
+      ],
+      "cards": [
+        "Elemental HERO Avian",
+        "Elemental HERO Burstinatrix",
+        "Elemental HERO Flame Wingman",
+        "Polymerization"
+      ]
+    }
+  ]
+}
