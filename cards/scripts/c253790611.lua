@@ -22,14 +22,14 @@ function s.initial_effect(c)
 	e2:SetOperation(s.tgop2)
 	c:RegisterEffect(e2)
 end
-s.listed_series={0xA24,0x587}
+s.listed_series={0xA24,0xC77}
 --search "Upgrade"
 function s.cost(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return true end
 	Duel.Hint(HINT_OPSELECTED,1-tp,e:GetDescription())
 end
 function s.thfilter1(c)
-	return c:IsCode(253790616) and c:IsType(TYPE_QUICKPLAY) and c:IsAbleToHand()
+	return c:IsSetCard(0xC77) and c:IsType(TYPE_QUICKPLAY) and c:IsAbleToHand()
 end
 function s.thtg1(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.thfilter1,tp,LOCATION_DECK,0,1,nil) end

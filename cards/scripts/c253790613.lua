@@ -30,9 +30,9 @@ function s.initial_effect(c)
 	c:RegisterEffect(e2)
 	Duel.AddCustomActivityCounter(id,ACTIVITY_CHAIN,s.chainfilter)
 end
-s.listed_series={0xA24,0x587}
+s.listed_series={0xA24,0xC77}
 function s.chainfilter(re,tp,cid)
-	return re:GetHandler():IsSetCard(0xA24) or re:GetHandler():IsCode(253790616,253791624)
+	return re:GetHandler():IsSetCard(0xA24) or re:GetHandler():IsSetCard(0xC77)
 end
 function s.filter(c)
 	return c:IsSetCard(0xA24) and not c:IsCode(id) and c:IsAbleToHand()
@@ -68,7 +68,7 @@ function s.spcost(e,tp,eg,ep,ev,re,r,rp,chk)
 	Duel.RegisterEffect(e1,tp)
 end
 function s.aclimit(e,re,tp)
-	return not re:GetHandler():IsCode(253790616,253790624) or re:GetHandler():IsSetCard(0xA24)
+	return not re:GetHandler():IsSetCard(0xC77) or re:GetHandler():IsSetCard(0xA24)
 end
 function s.sptg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.GetLocationCount(tp,LOCATION_MZONE)>0

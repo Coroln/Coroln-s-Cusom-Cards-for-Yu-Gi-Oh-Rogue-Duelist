@@ -42,7 +42,7 @@ function s.activate(e,tp,eg,ep,ev,re,r,rp)
 end
 --draw
 function s.filter1(c)
-	return c:IsCode(253790616,253790624) and c:IsSpell() and c:IsAbleToDeck()
+	return c:IsSetCard(0xC77) and c:IsSpell() and c:IsAbleToDeck()
 end
 function s.target1(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsPlayerCanDraw(tp)

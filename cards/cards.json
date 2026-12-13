@@ -2423,6 +2423,123 @@
         ]
       },
       "folder": "HERO"
+    },
+    {
+      "type": "Ritual Effect Monster",
+      "race": "Fiend",
+      "attribute": "DARK",
+      "level": 8,
+      "atk": 3000,
+      "defense": 2500,
+      "id": 233767055,
+      "folder": "Darkest Fiend",
+      "name": "Zorc, Darkest Fiend",
+      "archetypes": [
+        "Darkest Fiend"
+      ],
+      "desc": "Must first be Ritual Summoned with any \"Underworld\" Ritual Spell. If this card is Ritual Summoned: You can add 1 \"Underworld\" Spell from your Deck to your hand, except a Ritual Spell. Once per turn: You can banish 1 Fiend monster from your GY, then target 1 Fiend monster in your GY; Special Summon it. If this card is banished from the GY: You can destroy 1 card your opponent controls."
+    },
+    {
+      "id": 233767064,
+      "name": "Underworld Ritual of Fear",
+      "type": "Spell Card",
+      "race": "Ritual",
+      "desc": "This card can be used to Ritual Summon any \"Darkest Fiend\" Ritual Monster. Tribute monsters from your hand or field, and/or banish Fiend monsters from your GY, then Ritual Summon 1 \"Darkest Fiend\" Ritual Monster from your hand whose Level exactly equals the total Levels of those monsters. You can banish this card and 1 Fiend monster from your GY; add 1 \"Underworld\" Ritual Spell or \"Darkest Fiend\" Ritual Monster from your Deck to your hand. You can only use this effect of \"Underworld Ritual of Fear\" once per turn.",
+      "archetypes": [
+        "Underworld"
+      ],
+      "folder": "Underworld"
+    },
+    {
+      "type": "Ritual Effect Monster",
+      "race": "Fiend",
+      "attribute": "DARK",
+      "level": 8,
+      "atk": 2700,
+      "defense": 2500,
+      "folder": "Darkest Fiend",
+      "id": 233767056,
+      "name": "Pete, Darkest Fiend of the Legion",
+      "desc": "Must first be Ritual Summoned with any \"Underworld\" Ritual Spell. If this card is Ritual Summoned: You can shuffle 1 Fiend monster from your GY into your Deck, and if you do, Draw 2 cards. If this card attacks a Defense Position monster, inflict piercing battle damage. You can only Special Summon 1 \"Pete, Darkest Fiend of the Legion\" per turn. If this card is banished from your GY: You can target 1 card your opponent controls; return it to the hand."
+    },
+    {
+      "type": "Ritual Effect Monster",
+      "race": "Fiend",
+      "attribute": "DARK",
+      "level": 8,
+      "atk": 2800,
+      "defense": 2400,
+      "folder": "Darkest Fiend",
+      "id": 233767057,
+      "name": "Necros, Darkest Fiend",
+      "desc": "Must first be Ritual Summoned with any \"Underworld\" Ritual Spell. Once per turn: You can return 1 Fiend monster from your banishment to your GY, and if you do, target 1 monster your opponent controls; change it to face-down Defense Position. If this card is banished: return up to 3 Fiend monsters from your banishment to your GY, except \"Necro, Darkest Fiend."
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Dragon",
+      "attribute": "DARK",
+      "level": 8,
+      "atk": 2500,
+      "defense": 2000,
+      "folder": "Underworld",
+      "id": 233767058,
+      "name": "Bahamut, Dragon of the Darkest Underworld",
+      "desc": "This card on the field or in the GY is also treated as a Fiend monster. Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand or Banishment) by banishing 2 Fiend monsters from your GY, except \"Bahamut, Dragon of the Darkest Fiend\". Once per turn: You can banish 2 Fiend monsters from your GY, except \"Bahamut, Dragon of the Darkest Underworld\"; either add to your hand or send to the GY 1 banished Ritual Spell. If this card is banished from your GY: You can add 1 Level 4 Fiend monster with 1500 ATK from your Deck to your hand."
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Fiend",
+      "attribute": "DARK",
+      "level": 8,
+      "atk": 3000,
+      "defense": 2000,
+      "folder": "Underworld",
+      "id": 233767059,
+      "name": "Shego, Necromancer of the Darkest Underworld",
+      "desc": "You can Normal Summon this card without Tributing, but its original ATK/DEF become halved. If this card is Summoned: You can send 1 Fiend monster from your Deck to the GY."
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Fiend",
+      "attribute": "DARK",
+      "level": 4,
+      "atk": 1500,
+      "defense": 1600,
+      "folder": "Underworld",
+      "id": 233767061,
+      "name": "Soul Reaper from the Darkest Underworld",
+      "desc": "If this card is Summoned: You can reveal 1 \"Underworld\" Spell in your hand; Special Summon 1 Level 4 Fiend monster from your Deck, but it cannot be used as material for a Fusion Summon. If this card is banished from your GY: You can add 1 monster from your banishment to your hand, except \"Soul Reaper from the Darkest Underworld\". You can only use each effect of \"Soul Reaper from the Darkest Underworld\" once per turn."
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Fiend",
+      "attribute": "DARK",
+      "level": 4,
+      "atk": 1500,
+      "defense": 400,
+      "folder": "Underworld",
+      "id": 233767062,
+      "name": "Time Demon from the Darkest Underworld",
+      "desc": "If you control no monsters, you can Special Summon this card (from your hand). When you Ritual Summon a \"Darkest Fiend\" monster, you can banish this card from your GY as 1 of the monsters required for the Ritual Summon. If you Ritual Summon exactly 1 \"Darkest Fiend\" Ritual Monster with a card effect that requires use of monsters, this card you control can be used as the entire Tribute. If this card is banished from your GY: You can add 1 \"Underworld\" card from your Deck to your hand, except \"Time Demon from the Darkest Underworld\". You can only use this effect of \"Time Demon from the Darkest Underworld\" once per turn."
+    },
+    {
+      "type": "Spell Card",
+      "race": "Ritual",
+      "folder": "Underworld",
+      "id": 233767065,
+      "name": "Underworld Rule of Two",
+      "desc": "This card can be used to Ritual Summon any \"Darkest Fiend\" Ritual Monster. Tribute monsters from your hand or field, then Ritual Summon 1 \"Darkest Fiend\" Ritual Monster from your hand or GY whose Level exactly equals the total Levels of those monsters. You can only use this effect of \"Underworld Rule of Two\" once per turn. If you control no monsters: You can banish this card and 1 Fiend monster from your GY; add 1 \"Underworld\" Spell from your Deck to your hand."
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Underworld",
+      "id": 233767066,
+      "name": "Armageddon Temple",
+      "desc": "Add 1 \"Underworld\" Ritual Spell and 1 \"Darkest Fiend\" Ritual Monster from your Deck to your hand. You can banish this card from your GY; Special Summon 1 \"Underworld\" or \"Darkest Fiend\" monster from your Banishment. You can only use each effect of \"Armageddon Temple\" once per turn. \n(This card is always treated as a \"Underworld\" card.)",
+      "archetypes": [
+        "Underworld"
+      ]
     }
   ]
 }

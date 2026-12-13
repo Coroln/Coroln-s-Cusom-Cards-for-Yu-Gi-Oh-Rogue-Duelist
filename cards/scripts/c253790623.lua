@@ -75,7 +75,7 @@ function s.desop(e,tp,eg,ep,ev,re,r,rp)
 end
 --Set 1 "Upgrade" spell from deck
 function s.setfilter(c)
-	return c:IsSpell() and c:IsCode(253790616,253790624) and c:IsSSetable()
+	return c:IsSpell() and c:IsSetCard(0xC77) and c:IsSSetable()
 end
 function s.setop(e,tp,eg,ep,ev,re,r,rp)
 	if Duel.GetLocationCount(tp,LOCATION_SZONE)<1 then return end

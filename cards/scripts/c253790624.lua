@@ -18,7 +18,7 @@ function s.filter1(c)
 	return c:IsSetCard(0xA24) and c:IsType(TYPE_MONSTER) and c:IsAbleToHand()
 end
 function s.filter2(c)
-	return c:IsCode(253790616) and c:IsType(TYPE_QUICKPLAY) and c:IsAbleToHand()
+	return c:IsSetCard(0xC77) and c:IsType(TYPE_QUICKPLAY) and c:IsAbleToHand()
 end
 function s.target(e,tp,eg,ep,ev,re,r,rp,chk,chkc)
 	if chkc then return false end

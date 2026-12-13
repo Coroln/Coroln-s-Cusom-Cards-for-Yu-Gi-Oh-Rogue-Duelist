@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Coroln's Custom Cards",
-  "version": "1.0.9",
+  "version": "1.1.0",
   "author": "Coroln",
   "id": "ccc",
   "icon": "icon.png",
@@ -45,6 +45,13 @@
       "notes": [
         "Added some more \"HERO\" card that i couldn't previously",
         "Added \"Mechasect\" setcode back into the lua code (is annoying how archetypes are handled sometimes in this Modmaker)"
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-12-13",
+      "notes": [
+        "Added \"Darkest Fiend\" and associated \"Underworld\" Archetype"
       ]
     }
   ],
