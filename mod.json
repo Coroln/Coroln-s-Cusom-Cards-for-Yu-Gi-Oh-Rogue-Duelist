@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Coroln's Custom Cards",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "Coroln",
   "id": "ccc",
   "icon": "icon.png",
@@ -52,6 +52,15 @@
       "date": "2026-12-13",
       "notes": [
         "Added \"Darkest Fiend\" and associated \"Underworld\" Archetype"
+      ]
+    },
+    {
+      "version": "1.1.1",
+      "date": "2026-12-14",
+      "notes": [
+        "Added \"Eternal Punishment of the Underworld\"",
+        "fixed on summon effect of \"Zorc, Darkest Fiend\"",
+        "bug of \"Underworld Rule of Two\" (not able to be activated) currently not fixable, because there is no bug in the script the engine seems to be the problem here"
       ]
     }
   ],

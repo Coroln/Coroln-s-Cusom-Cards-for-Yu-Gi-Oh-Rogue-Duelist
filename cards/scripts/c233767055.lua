@@ -38,13 +38,13 @@ function s.initial_effect(c)
 	e3:SetOperation(s.operation)
 	c:RegisterEffect(e3)
 end
-s.listed_series={0xDA19}
+s.listed_series={0xD2B}
 --to hand
 function s.thcon(e,tp,eg,ep,ev,re,r,rp)
 	return e:GetHandler():IsSummonType(SUMMON_TYPE_RITUAL)
 end
 function s.thfilter(c)
-	return c:IsSetCard(0xDA19) and c:IsSpell() and not c:IsType(TYPE_RITUAL) and c:IsAbleToHand()
+	return c:IsSetCard(0xD2B) and c:IsSpell() and not c:IsType(TYPE_RITUAL) and c:IsAbleToHand()
 end
 function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.thfilter,tp,LOCATION_DECK,0,1,nil) end

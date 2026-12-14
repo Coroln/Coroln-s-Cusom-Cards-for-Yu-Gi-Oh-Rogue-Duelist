@@ -2540,6 +2540,14 @@
       "archetypes": [
         "Underworld"
       ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Continuous",
+      "folder": "Underworld",
+      "id": 233767067,
+      "name": "Eternal Punishment of the Underworld",
+      "desc": "Once per turn, If you control a Fiend Ritual Monster: You can activate 1 of the following effects.\n●Banish 1 card from your GY; destroy 1 card on the field.\n●Special Summon 1 Ritual Monster from your GY, Ignoring its Summoning conditions.\nWhile this card is face-up on the field, all Fiend monsters you control are unaffected by your opponent's card effects. You can only control 1 \"Eternal Punishment of the Underworld\"."
     }
   ]
 }
