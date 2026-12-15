@@ -6,7 +6,7 @@ function s.initial_effect(c)
 	local e1=Ritual.AddProcEqual{handler=c,filter=s.ritualfil,extrafil=s.extrafil,extratg=s.extratg,location=LOCATION_HAND|LOCATION_GRAVE}
 	--Search 1 "Underworld" Ritual Spell or "Darkest Fiend" Ritual Monster
 	local e2=Effect.CreateEffect(c)
-	e2:SetDescription(aux.Stringid(id,1))
+	e2:SetDescription(aux.Stringid(id,0))
 	e2:SetCategory(CATEGORY_SEARCH+CATEGORY_TOHAND)
 	e2:SetType(EFFECT_TYPE_IGNITION)
 	e2:SetRange(LOCATION_GRAVE)
@@ -18,10 +18,10 @@ function s.initial_effect(c)
 	c:RegisterEffect(e2)
 end
 s.listed_names={id}
-s.listed_series={0xA95,0xD2B}
+s.listed_series={0xE95,0xD2B}
 --Ritual Summon
 function s.ritualfil(c)
-	return c:IsSetCard(0xA95) and c:IsRitualMonster()
+	return c:IsSetCard(0xE95) and c:IsRitualMonster()
 end
 function s.mfilter(c)
 	return not Duel.IsPlayerAffectedByEffect(c:GetControler(),69832741) and c:HasLevel() and c:IsRace(RACE_FIEND) 

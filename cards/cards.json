@@ -23,7 +23,11 @@
       "archetypes": [
         "Mechasect"
       ],
-      "folder": "Mechasect"
+      "folder": "Mechasect",
+      "strings": [
+        "Search \"Upgrade\" Quick-Play Spell",
+        "Search \"Mechasect\" monster"
+      ]
     },
     {
       "type": "Effect Monster",
@@ -2437,7 +2441,12 @@
       "archetypes": [
         "Darkest Fiend"
       ],
-      "desc": "Must first be Ritual Summoned with any \"Underworld\" Ritual Spell. If this card is Ritual Summoned: You can add 1 \"Underworld\" Spell from your Deck to your hand, except a Ritual Spell. Once per turn: You can banish 1 Fiend monster from your GY, then target 1 Fiend monster in your GY; Special Summon it. If this card is banished from the GY: You can destroy 1 card your opponent controls."
+      "desc": "Must first be Ritual Summoned with any \"Underworld\" Ritual Spell. If this card is Ritual Summoned: You can add 1 \"Underworld\" Spell from your Deck to your hand, except a Ritual Spell. Once per turn: You can banish 1 Fiend monster from your GY, then target 1 Fiend monster in your GY; Special Summon it. If this card is banished from the GY: You can destroy 1 card your opponent controls.",
+      "strings": [
+        "Search 1 \"Underworld\" Ritual Spell",
+        "Special Summon 1 Fiend monster from your GY",
+        "Destroy 1 card your opponent controls"
+      ]
     },
     {
       "id": 233767064,
@@ -2448,7 +2457,11 @@
       "archetypes": [
         "Underworld"
       ],
-      "folder": "Underworld"
+      "folder": "Underworld",
+      "strings": [
+        "Ritual Summon",
+        "Search 1 \"Underworld\" Ritual Spell or \"Darkest Fiend\" Ritual Monster"
+      ]
     },
     {
       "type": "Ritual Effect Monster",
@@ -2460,7 +2473,11 @@
       "folder": "Darkest Fiend",
       "id": 233767056,
       "name": "Pete, Darkest Fiend of the Legion",
-      "desc": "Must first be Ritual Summoned with any \"Underworld\" Ritual Spell. If this card is Ritual Summoned: You can shuffle 1 Fiend monster from your GY into your Deck, and if you do, Draw 2 cards. If this card attacks a Defense Position monster, inflict piercing battle damage. You can only Special Summon 1 \"Pete, Darkest Fiend of the Legion\" per turn. If this card is banished from your GY: You can target 1 card your opponent controls; return it to the hand."
+      "desc": "Must first be Ritual Summoned with any \"Underworld\" Ritual Spell. If this card is Ritual Summoned: You can shuffle 1 Fiend monster from your GY into your Deck, and if you do, Draw 2 cards. If this card attacks a Defense Position monster, inflict piercing battle damage. You can only Special Summon 1 \"Pete, Darkest Fiend of the Legion\" per turn. If this card is banished from your GY: You can target 1 card your opponent controls; return it to the hand.",
+      "strings": [
+        "Draw 2 cards",
+        "Target 1 card your opponent controls; return it to the hand"
+      ]
     },
     {
       "type": "Ritual Effect Monster",
@@ -2472,7 +2489,11 @@
       "folder": "Darkest Fiend",
       "id": 233767057,
       "name": "Necros, Darkest Fiend",
-      "desc": "Must first be Ritual Summoned with any \"Underworld\" Ritual Spell. Once per turn: You can return 1 Fiend monster from your banishment to your GY, and if you do, target 1 monster your opponent controls; change it to face-down Defense Position. If this card is banished: return up to 3 Fiend monsters from your banishment to your GY, except \"Necro, Darkest Fiend."
+      "desc": "Must first be Ritual Summoned with any \"Underworld\" Ritual Spell. Once per turn: You can return 1 Fiend monster from your banishment to your GY, and if you do, target 1 monster your opponent controls; change it to face-down Defense Position. If this card is banished: return up to 3 Fiend monsters from your banishment to your GY, except \"Necro, Darkest Fiend.",
+      "strings": [
+        "Switch an opponent's monster to defense position",
+        "Return up to 3 banished fiends back to the GY"
+      ]
     },
     {
       "type": "Effect Monster",
@@ -2484,7 +2505,13 @@
       "folder": "Underworld",
       "id": 233767058,
       "name": "Bahamut, Dragon of the Darkest Underworld",
-      "desc": "This card on the field or in the GY is also treated as a Fiend monster. Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand or Banishment) by banishing 2 Fiend monsters from your GY, except \"Bahamut, Dragon of the Darkest Fiend\". Once per turn: You can banish 2 Fiend monsters from your GY, except \"Bahamut, Dragon of the Darkest Underworld\"; either add to your hand or send to the GY 1 banished Ritual Spell. If this card is banished from your GY: You can add 1 Level 4 Fiend monster with 1500 ATK from your Deck to your hand."
+      "desc": "This card on the field or in the GY is also treated as a Fiend monster. Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand or Banishment) by banishing 2 Fiend monsters from your GY, except \"Bahamut, Dragon of the Darkest Fiend\". Once per turn: You can banish 2 Fiend monsters from your GY, except \"Bahamut, Dragon of the Darkest Underworld\"; either add to your hand or send to the GY 1 banished Ritual Spell. If this card is banished from your GY: You can add 1 Level 4 Fiend monster with 1500 ATK from your Deck to your hand.",
+      "strings": [
+        "either add to hand or return to gy 1 Ritual Spell",
+        "Choose Ritual Spell",
+        "Add to your Hand?",
+        "Add 1 Level 4 Fiend-Type monster with 1500 ATK from your Deck to your hand"
+      ]
     },
     {
       "type": "Effect Monster",
@@ -2496,7 +2523,11 @@
       "folder": "Underworld",
       "id": 233767059,
       "name": "Shego, Necromancer of the Darkest Underworld",
-      "desc": "You can Normal Summon this card without Tributing, but its original ATK/DEF become halved. If this card is Summoned: You can send 1 Fiend monster from your Deck to the GY."
+      "desc": "You can Normal Summon this card without Tributing, but its original ATK/DEF become halved. If this card is Summoned: You can send 1 Fiend monster from your Deck to the GY.",
+      "strings": [
+        "Summon without Tribute?",
+        "Send 1 Fiend monster from your Deck to the GY"
+      ]
     },
     {
       "type": "Effect Monster",
@@ -2508,7 +2539,12 @@
       "folder": "Underworld",
       "id": 233767061,
       "name": "Soul Reaper from the Darkest Underworld",
-      "desc": "If this card is Summoned: You can reveal 1 \"Underworld\" Spell in your hand; Special Summon 1 Level 4 Fiend monster from your Deck, but it cannot be used as material for a Fusion Summon. If this card is banished from your GY: You can add 1 monster from your banishment to your hand, except \"Soul Reaper from the Darkest Underworld\". You can only use each effect of \"Soul Reaper from the Darkest Underworld\" once per turn."
+      "desc": "If this card is Summoned: You can reveal 1 \"Underworld\" Spell in your hand; Special Summon 1 Level 4 Fiend monster from your Deck, but it cannot be used as material for a Fusion Summon. If this card is banished from your GY: You can add 1 monster from your banishment to your hand, except \"Soul Reaper from the Darkest Underworld\". You can only use each effect of \"Soul Reaper from the Darkest Underworld\" once per turn.",
+      "strings": [
+        "Special Summon 1 Level 4 Fiend monster from your Deck",
+        "Add 1 banished monster",
+        "Cannot Be Material"
+      ]
     },
     {
       "type": "Effect Monster",
@@ -2520,7 +2556,10 @@
       "folder": "Underworld",
       "id": 233767062,
       "name": "Time Demon from the Darkest Underworld",
-      "desc": "If you control no monsters, you can Special Summon this card (from your hand). When you Ritual Summon a \"Darkest Fiend\" monster, you can banish this card from your GY as 1 of the monsters required for the Ritual Summon. If you Ritual Summon exactly 1 \"Darkest Fiend\" Ritual Monster with a card effect that requires use of monsters, this card you control can be used as the entire Tribute. If this card is banished from your GY: You can add 1 \"Underworld\" card from your Deck to your hand, except \"Time Demon from the Darkest Underworld\". You can only use this effect of \"Time Demon from the Darkest Underworld\" once per turn."
+      "desc": "If you control no monsters, you can Special Summon this card (from your hand). When you Ritual Summon a \"Darkest Fiend\" monster, you can banish this card from your GY as 1 of the monsters required for the Ritual Summon. If you Ritual Summon exactly 1 \"Darkest Fiend\" Ritual Monster with a card effect that requires use of monsters, this card you control can be used as the entire Tribute. If this card is banished from your GY: You can add 1 \"Underworld\" card from your Deck to your hand, except \"Time Demon from the Darkest Underworld\". You can only use this effect of \"Time Demon from the Darkest Underworld\" once per turn.",
+      "strings": [
+        "Add 1 \"Underworld\" card from your Deck to your hand"
+      ]
     },
     {
       "type": "Spell Card",
@@ -2528,7 +2567,10 @@
       "folder": "Underworld",
       "id": 233767065,
       "name": "Underworld Rule of Two",
-      "desc": "This card can be used to Ritual Summon any \"Darkest Fiend\" Ritual Monster. Tribute monsters from your hand or field, then Ritual Summon 1 \"Darkest Fiend\" Ritual Monster from your hand or GY whose Level exactly equals the total Levels of those monsters. You can only use this effect of \"Underworld Rule of Two\" once per turn. If you control no monsters: You can banish this card and 1 Fiend monster from your GY; add 1 \"Underworld\" Spell from your Deck to your hand."
+      "desc": "This card can be used to Ritual Summon any \"Darkest Fiend\" Ritual Monster. Tribute monsters from your hand or field, then Ritual Summon 1 \"Darkest Fiend\" Ritual Monster from your hand or GY whose Level exactly equals the total Levels of those monsters. You can only use this effect of \"Underworld Rule of Two\" once per turn. If you control no monsters: You can banish this card and 1 Fiend monster from your GY; add 1 \"Underworld\" Spell from your Deck to your hand.",
+      "strings": [
+        "Search 1 \"Underworld\" Spell"
+      ]
     },
     {
       "type": "Spell Card",
@@ -2539,6 +2581,10 @@
       "desc": "Add 1 \"Underworld\" Ritual Spell and 1 \"Darkest Fiend\" Ritual Monster from your Deck to your hand. You can banish this card from your GY; Special Summon 1 \"Underworld\" or \"Darkest Fiend\" monster from your Banishment. You can only use each effect of \"Armageddon Temple\" once per turn. \n(This card is always treated as a \"Underworld\" card.)",
       "archetypes": [
         "Underworld"
+      ],
+      "strings": [
+        "Search 1 \"Underworld\" Ritual Spell and 1 \"Darkest Fiend\" Ritual Monster",
+        "Special Summon 1 \"Darkest Fiend\" or \"Underworld\" from your Banishment"
       ]
     },
     {
@@ -2547,7 +2593,1736 @@
       "folder": "Underworld",
       "id": 233767067,
       "name": "Eternal Punishment of the Underworld",
-      "desc": "Once per turn, If you control a Fiend Ritual Monster: You can activate 1 of the following effects.\n●Banish 1 card from your GY; destroy 1 card on the field.\n●Special Summon 1 Ritual Monster from your GY, Ignoring its Summoning conditions.\nWhile this card is face-up on the field, all Fiend monsters you control are unaffected by your opponent's card effects. You can only control 1 \"Eternal Punishment of the Underworld\"."
+      "desc": "Once per turn, If you control a Fiend Ritual Monster: You can activate 1 of the following effects.\n●Banish 1 card from your GY; destroy 1 card on the field.\n●Special Summon 1 Ritual Monster from your GY, Ignoring its Summoning conditions.\nWhile this card is face-up on the field, all Fiend monsters you control are unaffected by your opponent's card effects. You can only control 1 \"Eternal Punishment of the Underworld\".",
+      "strings": [
+        "Either Destroy 1 card by banishing from GY OR Spsummon 1 Ritual Monster from GY",
+        "Destroy 1 card",
+        "Special Summon 1 Ritual Monster from GY"
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Generic",
+      "id": 210825682,
+      "name": "Pot of Poison",
+      "desc": "Pay for each card in both player's hand 500 LP; Draw 2 cards. You can only activate 1 \"Pot of Poison\" per turn. Once per turn, during your End Phase, while this card is your GY: You take 500 damage.",
+      "strings": [
+        "Draw 2 cards",
+        "Take 500 damage"
+      ],
+      "packs": [
+        {
+          "pack": "EN-LOB",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-YUGI",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-YUGI-MUTO",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-MAI-VALENTINE",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-ANUBIS",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-ARKANA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-LUMIS-AND-UMBRA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-ISHIZU-ISHTAR",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-ESPA-ROBA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-DUKE-DEVLIN",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-BONZ",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-MAKO-TSUNAMI",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-MARIK-ISHTAR",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-MAXIMILLION-PEGASUS",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-MOKUBA-KAIBA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-NOAH-KAIBA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-ODION",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-SERENITY-WHEELER",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-REX-RAPTOR",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-REBECCA-HAWKINS",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-RAFAEL",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-PARADOX-BROTHERS",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-PANIK",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-SETO-KAIBA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-SHADI",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-SOLOMON-MUTO",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-TEA-GARDNER",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-TRISTAN-TAYLOR",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-WEEVIL-UNDERWOOD",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-BAKURA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-MARIK",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-DARTZ",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "JP-BE2",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "JP-EE2",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "JP-LEC",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "CUSTOM-NIGHTMARE-LEGION",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "CUSTOM-KNIGHTS-AND-MAGI",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "CUSTOM-HEAVENS-WRATH",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "CUSTOM-STONE-AND-STEEL",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "CUSTOM-STORM-TIDE",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "CUSTOM-FORTUNES-GAMBIT",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "SUPREME_HERO",
+          "rarity": "Super Parallel Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Generic",
+      "id": 265439851,
+      "name": "Strange Fusion",
+      "desc": "Fusion Summon 1 Fusion Monster from your Extra Deck, by banishing Fusion Material mentioned on it from your Deck face-down. You cannot Special Summon monsters from the Extra Deck, except Fusion Monsters, the turn you activated this card. You can banish this card from your GY; Special Summon 1 Fusion Monster from your GY, but negate its Effect, also it cannot be used as Link Material. You can only use each effect of \"Strange Fusion\" once per turn.",
+      "strings": [
+        "Special Summon 1 Fusion Monster from the GY",
+        "Cannot Special Summon from the Extra Deck, except Fusion Monsters"
+      ],
+      "packs": [
+        {
+          "pack": "DRAFT-YAMI-YUGI",
+          "rarity": "Gold Rare"
+        },
+        {
+          "pack": "DRAFT-YUGI-MUTO",
+          "rarity": "Gold Rare"
+        },
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Gold Rare"
+        },
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Gold Rare"
+        },
+        {
+          "pack": "DRAFT-MAXIMILLION-PEGASUS",
+          "rarity": "Gold Rare"
+        },
+        {
+          "pack": "DRAFT-SERENITY-WHEELER",
+          "rarity": "Gold Rare"
+        },
+        {
+          "pack": "DRAFT-SETO-KAIBA",
+          "rarity": "Gold Rare"
+        },
+        {
+          "pack": "SUPREME_HERO",
+          "rarity": "Gold Rare"
+        },
+        {
+          "pack": "JP-EE2",
+          "rarity": "Gold Rare"
+        },
+        {
+          "pack": "JP-LEC",
+          "rarity": "Gold Rare"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Beast",
+      "attribute": "LIGHT",
+      "level": 4,
+      "atk": 1000,
+      "defense": 1000,
+      "folder": "Generic",
+      "id": 265439849,
+      "name": "Divine Sprinter",
+      "desc": "You can Special Summon this card (from your hand) by revealing a Divine Beast type monster in your hand. You can only Special Summon \"Divine Sprinter\" once per turn this way. This card can be treted as 1 or 3 Tributes for the Tribute Summon of a monster. if this card is sent to the gy: you can add 1 Divine Beast type monster from your Deck to your hand.",
+      "strings": [
+        "Search 1 Divine Beast monster from your Deck"
+      ],
+      "packs": [
+        {
+          "pack": "CUSTOM-NIGHTMARE-LEGION",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "CUSTOM-HEAVENS-WRATH",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Generic",
+      "id": 215920609,
+      "name": "Magical Doubling",
+      "desc": "Target 1 monster that was Summoned this turn; Special Summon 1 monster with the same name as the target from your Hand or GY. You can only activate 1 \"Magical Doubling\" per turn.",
+      "strings": [
+        "Special Summon"
+      ],
+      "packs": [
+        {
+          "pack": "EN-DR1"
+        },
+        {
+          "pack": "EN-DB1"
+        },
+        {
+          "pack": "EN-FET"
+        },
+        {
+          "pack": "EN-RDS"
+        },
+        {
+          "pack": "EN-SOD"
+        },
+        {
+          "pack": "EN-AST"
+        },
+        {
+          "pack": "JP-BE2"
+        },
+        {
+          "pack": "JP-EE2"
+        },
+        {
+          "pack": "JP-LEC"
+        },
+        {
+          "pack": "CUSTOM-STORM-TIDE"
+        },
+        {
+          "pack": "CUSTOM-STONE-AND-STEEL"
+        },
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS"
+        },
+        {
+          "pack": "CUSTOM-HEAVENS-WRATH"
+        },
+        {
+          "pack": "CUSTOM-KNIGHTS-AND-MAGI"
+        },
+        {
+          "pack": "CUSTOM-NIGHTMARE-LEGION"
+        },
+        {
+          "pack": "MACHINE_RULE"
+        },
+        {
+          "pack": "SUPREME_HERO"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Generic",
+      "id": 220015223,
+      "name": "Tribute to The Mighty",
+      "desc": "Tribute 1 face-up monster your opponent controls, then Special Summon 1 Level 5 or 6 monster from your hand, and if you do, your opponent draws 1 card. You can only activate 1 \"Tribute to The Mighty\" per turn.",
+      "strings": [
+        "Tribute to Special Summon"
+      ],
+      "packs": [
+        {
+          "pack": "EN-LOB",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "EN-MRL",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "EN-DCR",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "EN-MFC",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-YUGI",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-YUGI-MUTO",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-MAI-VALENTINE",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-ANUBIS",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-ARKANA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-LUMIS-AND-UMBRA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-ISHIZU-ISHTAR",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-ESPA-ROBA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-DUKE-DEVLIN",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-BONZ",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-MARIK-ISHTAR",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-MAXIMILLION-PEGASUS",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-MOKUBA-KAIBA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-NOAH-KAIBA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-ODION",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-PANIK",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-PARADOX-BROTHERS",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-RAFAEL",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-REBECCA-HAWKINS",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-REX-RAPTOR",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-SERENITY-WHEELER",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-SETO-KAIBA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-SHADI",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-SOLOMON-MUTO",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-TEA-GARDNER",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-TRISTAN-TAYLOR",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-WEEVIL-UNDERWOOD",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-BAKURA",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-MARIK",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "DRAFT-DARTZ",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "JP-BE2",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "JP-EE2",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "JP-LEC",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "SUPREME_HERO",
+          "rarity": "Super Parallel Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Super Parallel Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Generic",
+      "id": 234904906,
+      "name": "Cascading Cards",
+      "desc": "Both player can discard any number of cards from their hand (min. 1), then both player draw the same amount of cards they discarded, then both player discard all monster(s) drawn by this effect. You can only activate 1 \"Cascading Cards\" per turn.",
+      "strings": [
+        "Discard, then Draw, then Discard"
+      ],
+      "packs": [
+        {
+          "pack": "DRAFT-YAMI-YUGI",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-YUGI-MUTO",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-MAI-VALENTINE",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-ANUBIS",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-ARKANA",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-BONZ",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-DUKE-DEVLIN",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-ESPA-ROBA",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-ISHIZU-ISHTAR",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-LUMIS-AND-UMBRA",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-MAKO-TSUNAMI",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-MARIK-ISHTAR",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-MAXIMILLION-PEGASUS",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-MOKUBA-KAIBA",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-NOAH-KAIBA",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-ODION",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-PANIK",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-PARADOX-BROTHERS",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-RAFAEL",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-REBECCA-HAWKINS",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-REX-RAPTOR",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-SERENITY-WHEELER",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-SETO-KAIBA",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-SHADI",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-SOLOMON-MUTO",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-TEA-GARDNER",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-TRISTAN-TAYLOR",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-WEEVIL-UNDERWOOD",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-BAKURA",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-MARIK",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "DRAFT-DARTZ",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "JP-LEC",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "JP-EE2",
+          "rarity": "Ultra Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Generic",
+      "id": 254539906,
+      "name": "Summoning Gate",
+      "desc": "Discard 1 monster; Special Summon 1 monster with the same Level as the discarded card from your hand. You can only activate 1 \"Summoning gate\" per turn.",
+      "strings": [
+        "Special Summon"
+      ],
+      "packs": [
+        {
+          "pack": "DRAFT-YAMI-YUGI",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-YUGI-MUTO",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-MAI-VALENTINE",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-ANUBIS",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-ARKANA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-LUMIS-AND-UMBRA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-ISHIZU-ISHTAR",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-ESPA-ROBA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-DUKE-DEVLIN",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-BONZ",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-MAKO-TSUNAMI",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-MARIK-ISHTAR",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-MAXIMILLION-PEGASUS",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-MOKUBA-KAIBA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-NOAH-KAIBA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-ODION",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-SERENITY-WHEELER",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-REX-RAPTOR",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-REBECCA-HAWKINS",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-RAFAEL",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-PARADOX-BROTHERS",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-PANIK",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-SETO-KAIBA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-SHADI",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-SOLOMON-MUTO",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-TEA-GARDNER",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-TRISTAN-TAYLOR",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-WEEVIL-UNDERWOOD",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-MARIK",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Generic",
+      "id": 266057033,
+      "name": "Summoning-Cyclone",
+      "desc": "Target 1 Spell/Trap you control; destroy it, and if you do, Special Summon 1 Level 4 monster from your hand. You can banish this card from your GY and target 1 Spell/Trap you control; destroy it, and if you do, Special Summon 1 Level 4 monster from your GY. You can only use 1 Effect of \"Summoning-Cyclone\" per turn, and only once that turn.",
+      "strings": [
+        "Special Summon"
+      ],
+      "packs": [
+        {
+          "pack": "EN-MRL",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-YUGI",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-YUGI-MUTO",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-MAI-VALENTINE",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-ANUBIS",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-ARKANA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-BONZ",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-DUKE-DEVLIN",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-ESPA-ROBA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-ISHIZU-ISHTAR",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-LUMIS-AND-UMBRA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-MAKO-TSUNAMI",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-MARIK-ISHTAR",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-MAXIMILLION-PEGASUS",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-MOKUBA-KAIBA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-NOAH-KAIBA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-ODION",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-SERENITY-WHEELER",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-REX-RAPTOR",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-REBECCA-HAWKINS",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-RAFAEL",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-PARADOX-BROTHERS",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-PANIK",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-SETO-KAIBA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-SHADI",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-SOLOMON-MUTO",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-TEA-GARDNER",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-WEEVIL-UNDERWOOD",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-BAKURA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-MARIK",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-DARTZ",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "SUPREME_HERO",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Generic",
+      "id": 270341932,
+      "name": "Grave Convergence",
+      "desc": "Banish any number of cards from your GY (max. 5), then Special Summon up to that many monster(s) from your GY. You cannot Special Summon monster(s) from the GY the turn you activate this card, also you cannot conduct your Battle Phase this turn.",
+      "strings": [
+        "Can neither conduct your Battle Phase nor Special Summon monsters from the GY"
+      ],
+      "packs": [
+        {
+          "pack": "EN-MRL",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "EN-TP4",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "JP-EE2",
+          "rarity": "Ultra Rare"
+        },
+        {
+          "pack": "JP-LEC",
+          "rarity": "Ultra Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Generic",
+      "id": 290866612,
+      "name": "Ignis Burst",
+      "desc": "Special Summon 1 Level 3 or lower FIRE monster with an effect that allows him to attack directly from your hand, Deck, or GY, and if you do, it gains 1000 ATK, also it cannot be destroyed by battle. You can only activate 1 \"Ignis Burst\" per turn.",
+      "strings": [
+        "Special Summon"
+      ],
+      "packs": [
+        {
+          "pack": "EN-FET"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Ritual",
+      "folder": "Generic",
+      "id": 287740856,
+      "name": "Chaotic Ritual",
+      "desc": "This card is used to Ritual Summon any 1 non-Effect Ritual Monster. You must also send 1 Monster from your Deck to the GY whose Level equal the Level of that Ritual Monster. You can banish this card from your GY; add 1 non-Effect Ritual Monster from your Deck or GY to your hand, then you can add 1 Ritual Spell that mentions the added card from your GY to your hand. You can only use this effect of \"Chaotic Ritual\" once per turn.",
+      "strings": [
+        "Search 1 non-Effect Ritual Monster from your Deck or GY",
+        "Search 1 Ritual Spell that mentions it"
+      ],
+      "packs": [
+        {
+          "pack": "EN-LOB",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "EN-MRD",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "EN-MRL",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "EN-PSV",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "EN-LON",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "EN-MFC",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "EN-DCR",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-DL1",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-DL2",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-DL3",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-DL4",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-DL5",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-PP7",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-YUGI",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-LUMIS-AND-UMBRA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-NOAH-KAIBA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-BAKURA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-MAXIMILLION-PEGASUS",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-EE2",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-LEC",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Quick-Play",
+      "folder": "Generic",
+      "id": 229594757,
+      "name": "Grimoire of Duels",
+      "desc": "Discard 2 cards; place 1 Continuous Spell from your Deck face-up in your Spell/Trap Zone, but it cannot activate its effects this turn. If a Continuous Spell is destroyed, while this card is in your GY: You can both banish this card and 1 Spell/Trap from your GY; place 1 Continuous Spell from your Deck or GY face-up in your Spell/Trap Zone. You can only use this effect of \"Grimoire of Duels\" once per turn. You can only activate 1 \"Grimoire of Duels\" per turn.",
+      "strings": [
+        "Place 1 Continuous Spell from your Deck in your S&T Zone",
+        "Place 1 Continuous Spell from your Deck or GY in your S&T Zone"
+      ],
+      "packs": [
+        {
+          "pack": "EN-MRL",
+          "rarity": "Ultra Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Generic",
+      "id": 238583596,
+      "name": "Fairy Storm",
+      "desc": "Add 1 Fairy monster from your Deck to your hand.",
+      "strings": [
+        "Search 1 Fairy monster from your Deck"
+      ],
+      "packs": [
+        {
+          "pack": "JP-308"
+        },
+        {
+          "pack": "DRAFT-ISHIZU-ISHTAR"
+        },
+        {
+          "pack": "DRAFT-MARIK-ISHTAR"
+        },
+        {
+          "pack": "DRAFT-NOAH-KAIBA"
+        },
+        {
+          "pack": "DRAFT-SERENITY-WHEELER"
+        },
+        {
+          "pack": "DRAFT-TEA-GARDNER"
+        },
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Quick-Play",
+      "folder": "Generic",
+      "id": 2957150002,
+      "name": "Monster Cell Division",
+      "desc": "Tribute 1 Level 4 or lower monster; Special Summon 2 monsters with the same name as the Tributed monster from your Deck. You can only activate 1 \"Monster Cell Division\" per turn.",
+      "strings": [
+        "Special Summon"
+      ],
+      "packs": [
+        {
+          "pack": "EN-LOB"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Generic",
+      "id": 299997806,
+      "name": "Swarm Out!",
+      "desc": "Add 1 Level 4 or lower Insect monster from your Deck to your hand. During either players turn, you can banish this card from your GY; Special Summon 1 Insect monster from your hand or GY. You can only use 1 \"Swarm Out\" effect per turn, and only once that turn.",
+      "strings": [
+        "Search 1 Level 4 or lower Insect from your Deck"
+      ],
+      "packs": [
+        {
+          "pack": "DRAFT-WEEVIL-UNDERWOOD",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-BE2",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-EE2",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-LEC",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Quick-Play",
+      "folder": "Generic",
+      "id": 201315121,
+      "name": "Book of Dawn",
+      "desc": "Target 1 monster on the field; send it to the GY.",
+      "strings": [
+        "Send 1 monster to the GY"
+      ],
+      "packs": [
+        {
+          "pack": "EN-MRL",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "EN-MFC",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "EN-DCR",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "EN-IOC",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "EN-TP4",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-SM",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-SC",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-301",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-302",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-308",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-BC",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-DL1",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-DL2",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-DL3",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-DL4",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-DL5",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-PP7",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-YUGI",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-YUGI-MUTO",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-MAI-VALENTINE",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-ANUBIS",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-ARKANA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-BONZ",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-DUKE-DEVLIN",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-ESPA-ROBA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-ISHIZU-ISHTAR",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-LUMIS-AND-UMBRA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-MAKO-TSUNAMI",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-MARIK-ISHTAR",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-MAXIMILLION-PEGASUS",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-MOKUBA-KAIBA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-NOAH-KAIBA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-ODION",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-PANIK",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-PARADOX-BROTHERS",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-RAFAEL",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-REBECCA-HAWKINS",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-REX-RAPTOR",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-SERENITY-WHEELER",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-SETO-KAIBA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-SHADI",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-SOLOMON-MUTO",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-TEA-GARDNER",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-TRISTAN-TAYLOR",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-WEEVIL-UNDERWOOD",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-BAKURA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-MARIK",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "EN-FET",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-DARTZ",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "EN-SOD",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-BE2",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-EE2",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-LEC",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "SUPREME_HERO",
+          "rarity": "Super Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Generic",
+      "id": 201033313,
+      "name": "Bad Trade?",
+      "desc": "Banish 1 Spell Card from your hand; draw 2 cards.",
+      "strings": [
+        "Draw 2"
+      ],
+      "packs": [
+        {
+          "pack": "EN-MRL",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "EN-MFC",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-SM",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-303",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-BC",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-DL1",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-DL2",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-DL3",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-DL4",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-DL5",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-PP7",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-YUGI",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-YUGI-MUTO",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-MAI-VALENTINE",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-ANUBIS",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-ARKANA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-BANDIT-KEITH",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-BONZ",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-DUKE-DEVLIN",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-ESPA-ROBA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-ISHIZU-ISHTAR",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-LUMIS-AND-UMBRA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-MAKO-TSUNAMI",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-MARIK-ISHTAR",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-MAXIMILLION-PEGASUS",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-MOKUBA-KAIBA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-NOAH-KAIBA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-ODION",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-PANIK",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-PARADOX-BROTHERS",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-RAFAEL",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-REBECCA-HAWKINS",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-REX-RAPTOR",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-SERENITY-WHEELER",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-SETO-KAIBA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-SHADI",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-SOLOMON-MUTO",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-TEA-GARDNER",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-TRISTAN-TAYLOR",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-WEEVIL-UNDERWOOD",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-BAKURA",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-MARIK",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-DARTZ",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "EN-SOD",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-EE2",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "JP-LEC",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "MACHINE_RULE",
+          "rarity": "Starlight Rare"
+        },
+        {
+          "pack": "SUPREME_HERO",
+          "rarity": "Starlight Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Field",
+      "folder": "Generic",
+      "id": 223371612,
+      "name": "Darkest Underworld, Castle Dark",
+      "desc": "All Fiend and Zombie monster gain 500 ATK. Once per turn, during your Standby Phase: all monsters you currently control gain 200 ATK.",
+      "packs": [
+        {
+          "pack": "EN-LON",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "EN-LOD",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "EN-DCR",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "EN-IOC",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-LN",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-SC",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-305",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-306",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "JP-307",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-BONZ",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-MARIK-ISHTAR",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-PANIK",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-BAKURA",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-YAMI-MARIK",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-DARTZ",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "CUSTOM-NIGHTMARE-LEGION",
+          "rarity": "Rare"
+        }
+      ]
     }
+  ],
+  "_folders": [
+    "Generic"
   ]
 }

@@ -4,6 +4,7 @@ local s,id=GetID()
 function s.initial_effect(c)
 	--Activate (Search)
 	local e1=Effect.CreateEffect(c)
+  e1:SetDescription(aux.Stringid(id,0))
 	e1:SetCategory(CATEGORY_TOHAND+CATEGORY_SEARCH)
 	e1:SetType(EFFECT_TYPE_ACTIVATE)
 	e1:SetCode(EVENT_FREE_CHAIN)
@@ -13,7 +14,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e1)
   --Special Summon 1 "Darkest Fiend" or "Underworld" from your Banishment
 	local e2=Effect.CreateEffect(c)
-	e2:SetDescription(aux.Stringid(id,0))
+	e2:SetDescription(aux.Stringid(id,1))
 	e2:SetCategory(CATEGORY_SPECIAL_SUMMON)
 	e2:SetType(EFFECT_TYPE_IGNITION)
 	e2:SetRange(LOCATION_GRAVE)
@@ -24,13 +25,13 @@ function s.initial_effect(c)
 	c:RegisterEffect(e2)
 end
 s.listed_names={id}
-s.listed_series={0xA95,0xD2B}
+s.listed_series={0xE95,0xD2B}
 --Search
 function s.filter1(c)
 	return c:IsSpell() and c:IsType(TYPE_RITUAL) and c:IsSetCard(0xD2B) and c:IsAbleToHand()
 end
 function s.filter2(c)
-	return c:IsMonster() and c:IsType(TYPE_RITUAL) and c:IsSetCard(0xA95) and c:IsAbleToHand()
+	return c:IsMonster() and c:IsType(TYPE_RITUAL) and c:IsSetCard(0xE95) and c:IsAbleToHand()
 end
 function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.filter1,tp,LOCATION_DECK,0,1,nil)
@@ -52,7 +53,7 @@ function s.thop(e,tp,eg,ep,ev,re,r,rp)
 end
 --Special Summon 1 "Darkest Fiend" or "Underworld" from your Banishment
 function s.spfilter(c,e,tp)
-	return (c:IsSetCard(0xA95) or c:IsSetCard(0xD2B)) and c:IsMonster() and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
+	return (c:IsSetCard(0xE95) or c:IsSetCard(0xD2B)) and c:IsMonster() and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
 end
 function s.sptg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.GetLocationCount(tp,LOCATION_MZONE)>0

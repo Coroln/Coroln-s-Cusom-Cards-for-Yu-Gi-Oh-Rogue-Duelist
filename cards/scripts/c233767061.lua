@@ -22,7 +22,7 @@ function s.initial_effect(c)
   c:RegisterEffect(e1b)
   --Add 1 banished monster
 	local e2=Effect.CreateEffect(c)
-	e2:SetDescription(aux.Stringid(id,2))
+	e2:SetDescription(aux.Stringid(id,1))
 	e2:SetCategory(CATEGORY_TOHAND+CATEGORY_SEARCH)
 	e2:SetType(EFFECT_TYPE_SINGLE+EFFECT_TYPE_TRIGGER_O)
 	e2:SetProperty(EFFECT_FLAG_DELAY)
@@ -62,7 +62,7 @@ function s.spop(e,tp,eg,ep,ev,re,r,rp)
     if sc and Duel.SpecialSummonStep(sc,0,tp,tp,false,false,POS_FACEUP) then
         --Cannot Be Material
         local e3=Effect.CreateEffect(c)
-        e3:SetDescription(aux.Stringid(id,1))
+        e3:SetDescription(aux.Stringid(id,2))
         e3:SetProperty(EFFECT_FLAG_CLIENT_HINT)
         e3:SetType(EFFECT_TYPE_SINGLE)
         e3:SetCode(EFFECT_CANNOT_BE_FUSION_MATERIAL)

@@ -20,7 +20,7 @@ function s.initial_effect(c)
 	e2:SetValue(s.mtval)
 	c:RegisterEffect(e2)
   --Entire Tribute
-  local e3=Ritual.AddWholeLevelTribute(c,aux.FilterBoolFunction(Card.IsSetCard,0xA95))
+  local e3=Ritual.AddWholeLevelTribute(c,aux.FilterBoolFunction(Card.IsSetCard,0xE95))
 	e3:SetProperty(EFFECT_FLAG_SINGLE_RANGE)
 	e3:SetRange(LOCATION_MZONE)
   --Add 1 "Underworld" card
@@ -37,7 +37,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e4)
 end
 s.listed_names={id}
-s.listed_series={0xA95,0xD2B}
+s.listed_series={0xE95,0xD2B}
 --Special Summon itself from the hand if you control no monsters
 function s.spcon(e,c)
 	if c==nil then return true end
@@ -49,7 +49,7 @@ function s.con(e)
 	return not Duel.IsPlayerAffectedByEffect(e:GetHandlerPlayer(),CARD_SPIRIT_ELIMINATION)
 end
 function s.mtval(e,c)
-	return c:IsSetCard(0xDA18)
+	return c:IsSetCard(0xE95)
 end
 --Add 1 "Underworld" card
 function s.thcon(e,tp,eg,ep,ev,re,r,rp)
