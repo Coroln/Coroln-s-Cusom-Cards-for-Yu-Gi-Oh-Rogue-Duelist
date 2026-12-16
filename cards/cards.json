@@ -2954,167 +2954,163 @@
       "packs": [
         {
           "pack": "EN-LOB",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "EN-MRL",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "EN-DCR",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "EN-MFC",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-YAMI-YUGI",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-YUGI-MUTO",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-MAI-VALENTINE",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-ANUBIS",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-ARKANA",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-BANDIT-KEITH",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-LUMIS-AND-UMBRA",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-JOEY-WHEELER",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-ISHIZU-ISHTAR",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-ESPA-ROBA",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-DUKE-DEVLIN",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-BONZ",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-MARIK-ISHTAR",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-MAXIMILLION-PEGASUS",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-MOKUBA-KAIBA",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-NOAH-KAIBA",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-ODION",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-PANIK",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-PARADOX-BROTHERS",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-RAFAEL",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-REBECCA-HAWKINS",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-REX-RAPTOR",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-SERENITY-WHEELER",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-SETO-KAIBA",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-SHADI",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-SOLOMON-MUTO",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-TEA-GARDNER",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-TRISTAN-TAYLOR",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-WEEVIL-UNDERWOOD",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-YAMI-BAKURA",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-YAMI-MARIK",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-DARTZ",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "JP-BE2",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "JP-EE2",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "JP-LEC",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "SUPREME_HERO",
-          "rarity": "Super Parallel Rare"
-        },
-        {
-          "pack": "MACHINE_RULE",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         }
       ]
     },
@@ -3131,143 +3127,143 @@
       "packs": [
         {
           "pack": "DRAFT-YAMI-YUGI",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-YUGI-MUTO",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-MAI-VALENTINE",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-ANUBIS",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-ARKANA",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-BANDIT-KEITH",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-BONZ",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-DUKE-DEVLIN",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-ESPA-ROBA",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-ISHIZU-ISHTAR",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-JOEY-WHEELER",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-LUMIS-AND-UMBRA",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-MAKO-TSUNAMI",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-MARIK-ISHTAR",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-MAXIMILLION-PEGASUS",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-MOKUBA-KAIBA",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-NOAH-KAIBA",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-ODION",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-PANIK",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-PARADOX-BROTHERS",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-RAFAEL",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-REBECCA-HAWKINS",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-REX-RAPTOR",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-SERENITY-WHEELER",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-SETO-KAIBA",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-SHADI",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-SOLOMON-MUTO",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-TEA-GARDNER",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-TRISTAN-TAYLOR",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-WEEVIL-UNDERWOOD",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-YAMI-BAKURA",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-YAMI-MARIK",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "DRAFT-DARTZ",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "JP-LEC",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "JP-EE2",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         }
       ]
     },
@@ -3283,128 +3279,97 @@
       ],
       "packs": [
         {
-          "pack": "DRAFT-YAMI-YUGI",
-          "rarity": "Rare"
+          "pack": "DRAFT-YAMI-YUGI"
         },
         {
-          "pack": "DRAFT-YUGI-MUTO",
-          "rarity": "Rare"
+          "pack": "DRAFT-YUGI-MUTO"
         },
         {
-          "pack": "DRAFT-MAI-VALENTINE",
-          "rarity": "Rare"
+          "pack": "DRAFT-MAI-VALENTINE"
         },
         {
-          "pack": "DRAFT-ANUBIS",
-          "rarity": "Rare"
+          "pack": "DRAFT-ANUBIS"
         },
         {
-          "pack": "DRAFT-ARKANA",
-          "rarity": "Rare"
+          "pack": "DRAFT-ARKANA"
         },
         {
-          "pack": "DRAFT-BANDIT-KEITH",
-          "rarity": "Rare"
+          "pack": "DRAFT-BANDIT-KEITH"
         },
         {
-          "pack": "DRAFT-LUMIS-AND-UMBRA",
-          "rarity": "Rare"
+          "pack": "DRAFT-LUMIS-AND-UMBRA"
         },
         {
-          "pack": "DRAFT-JOEY-WHEELER",
-          "rarity": "Rare"
+          "pack": "DRAFT-JOEY-WHEELER"
         },
         {
-          "pack": "DRAFT-ISHIZU-ISHTAR",
-          "rarity": "Rare"
+          "pack": "DRAFT-ISHIZU-ISHTAR"
         },
         {
-          "pack": "DRAFT-ESPA-ROBA",
-          "rarity": "Rare"
+          "pack": "DRAFT-ESPA-ROBA"
         },
         {
-          "pack": "DRAFT-DUKE-DEVLIN",
-          "rarity": "Rare"
+          "pack": "DRAFT-DUKE-DEVLIN"
         },
         {
-          "pack": "DRAFT-BONZ",
-          "rarity": "Rare"
+          "pack": "DRAFT-BONZ"
         },
         {
-          "pack": "DRAFT-MAKO-TSUNAMI",
-          "rarity": "Rare"
+          "pack": "DRAFT-MAKO-TSUNAMI"
         },
         {
-          "pack": "DRAFT-MARIK-ISHTAR",
-          "rarity": "Rare"
+          "pack": "DRAFT-MARIK-ISHTAR"
         },
         {
-          "pack": "DRAFT-MAXIMILLION-PEGASUS",
-          "rarity": "Rare"
+          "pack": "DRAFT-MAXIMILLION-PEGASUS"
         },
         {
-          "pack": "DRAFT-MOKUBA-KAIBA",
-          "rarity": "Rare"
+          "pack": "DRAFT-MOKUBA-KAIBA"
         },
         {
-          "pack": "DRAFT-NOAH-KAIBA",
-          "rarity": "Rare"
+          "pack": "DRAFT-NOAH-KAIBA"
         },
         {
-          "pack": "DRAFT-ODION",
-          "rarity": "Rare"
+          "pack": "DRAFT-ODION"
         },
         {
-          "pack": "DRAFT-SERENITY-WHEELER",
-          "rarity": "Rare"
+          "pack": "DRAFT-SERENITY-WHEELER"
         },
         {
-          "pack": "DRAFT-REX-RAPTOR",
-          "rarity": "Rare"
+          "pack": "DRAFT-REX-RAPTOR"
         },
         {
-          "pack": "DRAFT-REBECCA-HAWKINS",
-          "rarity": "Rare"
+          "pack": "DRAFT-REBECCA-HAWKINS"
         },
         {
-          "pack": "DRAFT-RAFAEL",
-          "rarity": "Rare"
+          "pack": "DRAFT-RAFAEL"
         },
         {
-          "pack": "DRAFT-PARADOX-BROTHERS",
-          "rarity": "Rare"
+          "pack": "DRAFT-PARADOX-BROTHERS"
         },
         {
-          "pack": "DRAFT-PANIK",
-          "rarity": "Rare"
+          "pack": "DRAFT-PANIK"
         },
         {
-          "pack": "DRAFT-SETO-KAIBA",
-          "rarity": "Rare"
+          "pack": "DRAFT-SETO-KAIBA"
         },
         {
-          "pack": "DRAFT-SHADI",
-          "rarity": "Rare"
+          "pack": "DRAFT-SHADI"
         },
         {
-          "pack": "DRAFT-SOLOMON-MUTO",
-          "rarity": "Rare"
+          "pack": "DRAFT-SOLOMON-MUTO"
         },
         {
-          "pack": "DRAFT-TEA-GARDNER",
-          "rarity": "Rare"
+          "pack": "DRAFT-TEA-GARDNER"
         },
         {
-          "pack": "DRAFT-TRISTAN-TAYLOR",
-          "rarity": "Rare"
+          "pack": "DRAFT-TRISTAN-TAYLOR"
         },
         {
-          "pack": "DRAFT-WEEVIL-UNDERWOOD",
-          "rarity": "Rare"
+          "pack": "DRAFT-WEEVIL-UNDERWOOD"
         },
         {
-          "pack": "DRAFT-YAMI-MARIK",
-          "rarity": "Rare"
+          "pack": "DRAFT-YAMI-MARIK"
         }
       ]
     },
@@ -3574,19 +3539,19 @@
       "packs": [
         {
           "pack": "EN-MRL",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "EN-TP4",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "JP-EE2",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         },
         {
           "pack": "JP-LEC",
-          "rarity": "Ultra Rare"
+          "rarity": "Super Rare"
         }
       ]
     },
@@ -3765,6 +3730,24 @@
       "packs": [
         {
           "pack": "EN-LOB"
+        },
+        {
+          "pack": "JP-DL1"
+        },
+        {
+          "pack": "JP-DL2"
+        },
+        {
+          "pack": "JP-DL3"
+        },
+        {
+          "pack": "JP-DL4"
+        },
+        {
+          "pack": "JP-DL5"
+        },
+        {
+          "pack": "JP-PP7"
         }
       ]
     },
@@ -3780,8 +3763,7 @@
       ],
       "packs": [
         {
-          "pack": "DRAFT-WEEVIL-UNDERWOOD",
-          "rarity": "Rare"
+          "pack": "DRAFT-WEEVIL-UNDERWOOD"
         },
         {
           "pack": "JP-BE2",
@@ -4292,28 +4274,22 @@
           "rarity": "Rare"
         },
         {
-          "pack": "DRAFT-BONZ",
-          "rarity": "Rare"
+          "pack": "DRAFT-BONZ"
         },
         {
-          "pack": "DRAFT-MARIK-ISHTAR",
-          "rarity": "Rare"
+          "pack": "DRAFT-MARIK-ISHTAR"
         },
         {
-          "pack": "DRAFT-PANIK",
-          "rarity": "Rare"
+          "pack": "DRAFT-PANIK"
         },
         {
-          "pack": "DRAFT-YAMI-BAKURA",
-          "rarity": "Rare"
+          "pack": "DRAFT-YAMI-BAKURA"
         },
         {
-          "pack": "DRAFT-YAMI-MARIK",
-          "rarity": "Rare"
+          "pack": "DRAFT-YAMI-MARIK"
         },
         {
-          "pack": "DRAFT-DARTZ",
-          "rarity": "Rare"
+          "pack": "DRAFT-DARTZ"
         },
         {
           "pack": "CUSTOM-NIGHTMARE-LEGION",

@@ -144,6 +144,205 @@
           ]
         }
       ]
+    },
+    {
+      "key": "fiend_surgery",
+      "name": "Fiend Surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Fined. With other Surgery relics, they have all of those Types.",
+      "art": "fiend_surgery.png"
+    },
+    {
+      "key": "zombie_surgery",
+      "name": "Zombie Surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Zombie. With other Surgery relics, they have all of those Types.",
+      "art": "zombie_surgery.png"
+    },
+    {
+      "name": "Fairy Surgery",
+      "key": "fairy_surgery",
+      "price": 100,
+      "tag": "other",
+      "art": "fairy_surgery.png",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Fairy. With other Surgery relics, they have all of those Types."
+    },
+    {
+      "name": "Rock Surgery",
+      "key": "rock_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Rock. With other Surgery relics, they have all of those Types.",
+      "art": "rock_surgery.png"
+    },
+    {
+      "name": "Pyro Surgery",
+      "key": "pyro_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Pyro. With other Surgery relics, they have all of those Types.",
+      "art": "pyro_surgery.png"
+    },
+    {
+      "name": "Aqua Surgery",
+      "key": "aqua_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Aqua. With other Surgery relics, they have all of those Types.",
+      "art": "aqua_surgery.png"
+    },
+    {
+      "name": "Beast Surgery",
+      "key": "beast_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Beast. With other Surgery relics, they have all of those Types.",
+      "art": "beast_surgery.png"
+    },
+    {
+      "name": "Beast-Warrior Surgery",
+      "key": "beastwarrior_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Beast-Warrior. With other Surgery relics, they have all of those Types.",
+      "art": "beastwarrior_surgery.png"
+    },
+    {
+      "name": "Winged Beast Surgery",
+      "key": "winged_beast_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Winged Beast. With other Surgery relics, they have all of those Types.",
+      "art": "winged_beast_surgery.png"
+    },
+    {
+      "name": "Divine-Beast Surgery",
+      "key": "divinebeast_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Divine-Beast. With other Surgery relics, they have all of those Types.",
+      "art": "divinebeast_surgery.png"
+    },
+    {
+      "name": "Dragon Surgery",
+      "key": "dragon_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Dragon. With other Surgery relics, they have all of those Types.",
+      "art": "dragon_surgery.png"
+    },
+    {
+      "name": "Dinosaur Surgery",
+      "key": "dinosaur_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Dinosaur. With other Surgery relics, they have all of those Types.",
+      "art": "dinosaur_surgery.png"
+    },
+    {
+      "name": "Fish Surgery",
+      "key": "fish_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Fish. With other Surgery relics, they have all of those Types.",
+      "art": "fish_surgery.png"
+    },
+    {
+      "name": "Insect Surgery",
+      "key": "insect_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Insect. With other Surgery relics, they have all of those Types.",
+      "art": "insect_surgery.png"
+    },
+    {
+      "name": "Machine Surgery",
+      "key": "machine_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Machine. With other Surgery relics, they have all of those Types.",
+      "art": "machine_surgery.png"
+    },
+    {
+      "name": "Reptile Surgery",
+      "key": "reptile_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Reptile. With other Surgery relics, they have all of those Types.",
+      "art": "reptile_surgery.png"
+    },
+    {
+      "name": "Plant Surgery",
+      "key": "plant_surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Plant. With other Surgery relics, they have all of those Types.",
+      "art": "plant_surgery.png"
+    },
+    {
+      "name": "Spellcaster Surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Spellcaster. With other Surgery relics, they have all of those Types.",
+      "key": "spellcaster_surgery",
+      "art": "spellcaster_surgery.png"
+    },
+    {
+      "name": "Thunder Surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Thunder. With other Surgery relics, they have all of those Types.",
+      "key": "thunder_surgery",
+      "art": "thunder_surgery.png"
+    },
+    {
+      "name": "Warrior Surgery",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Warrior. With other Surgery relics, they have all of those Types.",
+      "key": "warrior_surgery",
+      "art": "warrior_surgery.png"
+    },
+    {
+      "name": "Sea Serpent",
+      "price": 100,
+      "tag": "other",
+      "description": "Your monsters in your hand, Deck, GY and on the field become Sea Serpent. With other Surgery relics, they have all of those Types.",
+      "key": "sea_serpent_surgery",
+      "art": "sea_serpent_surgery.png"
+    },
+    {
+      "fused_from": [
+        "zombie_surgery",
+        "fairy_surgery",
+        "beast_surgery",
+        "aqua_surgery",
+        "dinosaur_surgery",
+        "divinebeast_surgery",
+        "dragon_surgery",
+        "beastwarrior_surgery",
+        "fiend_surgery",
+        "fish_surgery",
+        "insect_surgery",
+        "machine_surgery",
+        "pyro_surgery",
+        "rock_surgery",
+        "reptile_surgery",
+        "sea_serpent_surgery",
+        "spellcaster_surgery",
+        "thunder_surgery",
+        "warrior_surgery",
+        "winged_beast_surgery"
+      ],
+      "name": "DNA Surgery",
+      "key": "dna_surgery",
+      "tag": "other",
+      "price": 270,
+      "needed": 3,
+      "art": "dna_surgery.png",
+      "description": "All your monsters are treated as having every Type"
     }
   ]
 }

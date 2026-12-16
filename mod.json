@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Coroln's Custom Cards",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "author": "Coroln",
   "id": "ccc",
   "icon": "icon.png",
@@ -69,6 +69,14 @@
       "notes": [
         "all \"Underworld\" cards now work",
         "added a ton of generic cards have fun finding and using them. :D"
+      ]
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "notes": [
+        "Added DNA Surgery Relics to change Monster types and a fusion relic of them that gives your monsters all Monster types",
+        "changed some raritys of cards"
       ]
     }
   ],
