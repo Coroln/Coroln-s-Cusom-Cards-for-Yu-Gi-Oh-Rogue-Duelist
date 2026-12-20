@@ -29,6 +29,61 @@
         233767056,
         233767055
       ]
+    },
+    "race:Warrior": {
+      "add": [
+        23204029,
+        21844576,
+        59793705,
+        63060238,
+        64655485,
+        79979666,
+        58932615,
+        80908502,
+        8593259,
+        84327329,
+        95486586,
+        41517968,
+        29343734,
+        33574806,
+        35809262,
+        93347961,
+        16304628,
+        36841733,
+        3642509,
+        14225239,
+        52031567,
+        81003500,
+        89252153,
+        89943723,
+        69884162,
+        72926163,
+        41436536,
+        60493189,
+        89312388,
+        47737087,
+        50720316,
+        25366484,
+        56733747,
+        20721928,
+        81197327,
+        40044918,
+        61204971,
+        19222426,
+        9327502,
+        55615891,
+        10526791,
+        86188410,
+        13243124,
+        87758525,
+        59642500,
+        85672957,
+        89870349,
+        58147549,
+        50608164,
+        10920352,
+        32828466
+      ]
     }
   },
   "relic_themes": {
@@ -36,6 +91,190 @@
       {
         "categories": [
           "race:Fairy"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "aqua_surgery": [
+      {
+        "categories": [
+          "race:Aqua"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "beast_surgery": [
+      {
+        "categories": [
+          "race:Beast"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "beastwarrior_surgery": [
+      {
+        "categories": [
+          "race:Beast-Warrior"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "dinosaur_surgery": [
+      {
+        "categories": [
+          "race:Dinosaur"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "divinebeast_surgery": [
+      {
+        "categories": [
+          "race:Divine-Beast"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "dragon_surgery": [
+      {
+        "categories": [
+          "race:Dragon"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "fairy_surgery": [
+      {
+        "categories": [
+          "race:Fairy"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "fiend_surgery": [
+      {
+        "categories": [
+          "race:Fiend"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "fish_surgery": [
+      {
+        "categories": [
+          "race:Fish"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "insect_surgery": [
+      {
+        "categories": [
+          "race:Insect"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "machine_surgery": [
+      {
+        "categories": [
+          "race:Machine"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "mechanisation": [
+      {
+        "categories": [
+          "race:Machine"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "plant_surgery": [
+      {
+        "categories": [
+          "race:Plant"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "pyro_surgery": [
+      {
+        "categories": [
+          "race:Pyro"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "reptile_surgery": [
+      {
+        "categories": [
+          "race:Reptile"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "rock_surgery": [
+      {
+        "categories": [
+          "race:Rock"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "sea_serpent_surgery": [
+      {
+        "categories": [
+          "race:Sea Serpent"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "spellcaster_surgery": [
+      {
+        "categories": [
+          "race:Spellcaster"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "thunder_surgery": [
+      {
+        "categories": [
+          "race:Thunder"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "warrior_surgery": [
+      {
+        "categories": [
+          "race:Warrior"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "little_hero": [
+      {
+        "categories": [
+          "race:Warrior"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "winged_beast_surgery": [
+      {
+        "categories": [
+          "race:Winged Beast"
+        ],
+        "kind": "broad"
+      }
+    ],
+    "zombie_surgery": [
+      {
+        "categories": [
+          "race:Zombie"
         ],
         "kind": "broad"
       }

@@ -2722,7 +2722,7 @@
         },
         {
           "pack": "DRAFT-SOLOMON-MUTO",
-          "rarity": "Super Parallel Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-TEA-GARDNER",
@@ -2795,6 +2795,64 @@
         {
           "pack": "SUPREME_HERO",
           "rarity": "Super Parallel Rare"
+        }
+      ],
+      "decks": [
+        {
+          "deck": "tutorial-1",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-2",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-3",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-4",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-5",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-6",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-7",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-8",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-9",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-10",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-11",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-12",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-13",
+          "copies": 1
+        },
+        {
+          "deck": "tutorial-14",
+          "copies": 1
         }
       ]
     },
@@ -3227,10 +3285,6 @@
         },
         {
           "pack": "DRAFT-SHADI",
-          "rarity": "Super Rare"
-        },
-        {
-          "pack": "DRAFT-SOLOMON-MUTO",
           "rarity": "Super Rare"
         },
         {
@@ -3721,7 +3775,7 @@
       "type": "Spell Card",
       "race": "Quick-Play",
       "folder": "Generic",
-      "id": 2957150002,
+      "id": 295715002,
       "name": "Monster Cell Division",
       "desc": "Tribute 1 Level 4 or lower monster; Special Summon 2 monsters with the same name as the Tributed monster from your Deck. You can only activate 1 \"Monster Cell Division\" per turn.",
       "strings": [
@@ -3964,7 +4018,7 @@
         },
         {
           "pack": "DRAFT-SOLOMON-MUTO",
-          "rarity": "Super Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-TEA-GARDNER",
@@ -4181,7 +4235,7 @@
         },
         {
           "pack": "DRAFT-SOLOMON-MUTO",
-          "rarity": "Super Rare"
+          "rarity": "Rare"
         },
         {
           "pack": "DRAFT-TEA-GARDNER",
