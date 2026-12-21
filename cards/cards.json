@@ -4350,9 +4350,438 @@
           "rarity": "Rare"
         }
       ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Dragon",
+      "attribute": "DARK",
+      "level": 7,
+      "atk": 2400,
+      "defense": 2000,
+      "folder": "Red-Eyes",
+      "id": 280000082,
+      "name": "Red-Eyes Black Ash-Dragon",
+      "desc": "This card is treated as a Normal Monster while in the hand or Graveyard. If you control no Monster or all monster you control are \"Red-Eyes\"-monster or Fusionmonster that list a \"Red-Eyes\" as its Fusiomaterials, you can Special summon this card from your hand. If You control no monster, you can special summon this card (from your GY). You can only Special Summon \"Red-Eyes B. Ash-Dragon\" once per turn this way.",
+      "packs": [
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-REX-RAPTOR",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Dragon",
+      "attribute": "DARK",
+      "level": 7,
+      "atk": 2600,
+      "defense": 2000,
+      "folder": "Red-Eyes",
+      "id": 280000083,
+      "name": "Red-Eyes Black Thousand Dragon",
+      "desc": "1 \"Red-Eyes\" Monster + 1 \"Time Wizard\"\nIf your \"Red-Eyes\" monster attacks, your opponent cannot activate cards or effects until the end of the Damage Step. During your opponent's turn (Quick Effect): You can Tribute this card, then target 2 \"Red-Eyes\" non-Fusion Monsters with different names in your GY; Special Summon them. They cannot be destroyed by battle this turn. You can only use this effect of \"Red-Eyes Black Thousand Dragon\" once per turn. ",
+      "materials": [
+        {
+          "k": "arch",
+          "v": "Red-Eyes"
+        },
+        {
+          "k": "code",
+          "v": 71625222
+        }
+      ],
+      "strings": [
+        "Special Summon 2 non-Fusion \"Red-Eyes\" monsters with different names from GY"
+      ],
+      "packs": [
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-REX-RAPTOR",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Dragon",
+      "attribute": "DARK",
+      "level": 9,
+      "atk": 3200,
+      "defense": 2500,
+      "folder": "Red-Eyes",
+      "id": 280000085,
+      "name": "Red-Eyes Blaster Dragon",
+      "desc": "1 Level 7 or higher \"Red-Eyes\" Monster + 1 Dragon Effect Monster\nThis card is unaffected by your opponent's monster effects. You can target 1 \"Red-Eyes\" Monster in your GY, except \"Red-Eyes Blaster Dragon\"; inflict Damage to your opponent equal to its ATK, then shuffle it into the Deck or Extra Deck. You can only use this effect of \"Red-Eyes Blaster Dragon\" once per turn. Once per turn: You can send up to 2 Dark Dragon monster from your Deck to the GY, and if you do, for each monster sent to the GY, this card gains 1 additional attack during each Battle Phase.",
+      "packs": [
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Super Rare"
+        },
+        {
+          "pack": "DRAFT-REX-RAPTOR",
+          "rarity": "Super Rare"
+        }
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Normal",
+      "folder": "Time Wizard",
+      "id": 297668459,
+      "name": "Time Roulette Go!",
+      "desc": "Special Summon 1 Fusion Monster from your Extra Deck that list the card \"Time Wizard\" as Fusion Material (This is treated as Fusion Summon.) This card's activation is treated as right calling of the coin toss by the effect of \"Time Wizard\". You can only activate \"Time Roulette Go!\" once per turn.",
+      "packs": [
+        {
+          "pack": "DRAFT-JOEY-WHEELER"
+        },
+        {
+          "pack": "JP-BE2"
+        },
+        {
+          "pack": "EN-DB1"
+        },
+        {
+          "pack": "DRAFT-YAMI-YUGI"
+        },
+        {
+          "pack": "DRAFT-YUGI-MUTO"
+        },
+        {
+          "pack": "DRAFT-MAI-VALENTINE"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Spellcaster",
+      "attribute": "DARK",
+      "level": 8,
+      "atk": 2300,
+      "defense": 2800,
+      "folder": "Time Wizard",
+      "id": 209977018,
+      "name": "Dark Seeress",
+      "desc": "Cannot be Normal Summoned/Set. Must first be Special Summoned by its own effect. After applying the effect of \"Time Wizard\" in which you called the coin toss right, you can: Tribute 1 \"Dark Magician Girl\"; Special Summon this card from your hand or Deck. If this card is Special Summoned: You can add 1 Spell from your GY to your hand. You can only use this effect of \"Dark Seeress\" once per turn.",
+      "strings": [
+        "Special Summon this card",
+        "add 1 spell from grave"
+      ],
+      "packs": [
+        {
+          "pack": "DRAFT-YAMI-YUGI",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-YUGI-MUTO",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-TEA-GARDNER",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Winged Beast",
+      "attribute": "WIND",
+      "level": 8,
+      "atk": 2250,
+      "defense": 3200,
+      "folder": "Time Wizard",
+      "id": 241564202,
+      "name": "Harpie Lady Elders",
+      "desc": "Cannot be Normal Summoned/Set. Must first be Special Summoned by its own effect. After applying the effect of \"Time Wizard\" in which you called the coin toss right, you can: Tribute 1 \"Harpie Lady\"; Special Summon this card from your hand or Deck. This card's name becomes \"Harpie Lady\" while on the field or in the GY.  During your Main Phase: You can discard 1 card; return 1 monster on the field or GY to the hand. You can only use this effect of \"Harpie Lady Elders\" once per turn.",
+      "strings": [
+        "Special Summon",
+        "Return a monster to hand"
+      ],
+      "packs": [
+        {
+          "pack": "DRAFT-MAI-VALENTINE",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "DRAFT-JOEY-WHEELER",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "EN-MRD",
+          "rarity": "Rare"
+        },
+        {
+          "pack": "EN-DB1"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 8,
+      "atk": 3000,
+      "defense": 1000,
+      "folder": "Dragonling",
+      "id": 216429837,
+      "name": "Melon Dragonling",
+      "desc": "If you have 10 or more Plant monsters in your GY, you can Special Summon this card (from your hand). You can discard this card; Send the top 3 cards of your Deck to the GY. You can only use this effect of \"Melon Dragonling\" once per turn. When your opponent activates a card or effect (Quick Effect): You can tribute this card; negate the activation, and if you do, destroy it. During the End Phase, if the previous effect was applied this turn: You can Special Summon this card from your GY.",
+      "archetypes": [
+        "Dragonling"
+      ],
+      "strings": [
+        "Negate",
+        "Special Summon from grave"
+      ],
+      "packs": [
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS",
+          "rarity": "Super Rare"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 6,
+      "atk": 2500,
+      "defense": 1000,
+      "folder": "Dragonling",
+      "id": 216429836,
+      "name": "Pumpkin Dragonling",
+      "desc": "If you have 2 or more Plant monsters in your GY, you can Special Summon this card (from your hand). If this card is destroyed: Send the top 3 cards of your Deck to the GY. You can only use this effect of \"Pumpkin Dragonling\" once per turn.",
+      "packs": [
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS",
+          "rarity": "Rare"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1800,
+      "defense": 1000,
+      "folder": "Dragonling",
+      "id": 216429834,
+      "name": "Carrot Dragonling",
+      "desc": "If this card is sent to the GY by card effect: You can target 1 Spell/Trap on the field; destroy it, then send the top card of your Deck to the GY. If a \"Dragonling\" monster(s) is sent from your Deck to the GY: You can Special Summon this card from your hand, and if you do, send the top card of your Deck to the GY. You can only use each effect of \"Carrot Dragonling\" once per turn.",
+      "strings": [
+        "Destroy 1 Spell/Trap",
+        "Special Summon itself from hand then mill 1"
+      ],
+      "packs": [
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1600,
+      "defense": 1000,
+      "folder": "Dragonling",
+      "id": 216429839,
+      "name": "Radish Dragonling",
+      "desc": "When your opponent activates a card or effect (Quick Effect): You can reveal this card from your hand; send the top card of your Deck to the GY, then if the sent card was a \"Dragonling\" monster, negate the activation, and if you do, Special Summon this card from your hand. You can only use this effect of \"Radish Dragonling\" once per turn.",
+      "strings": [
+        "negate"
+      ],
+      "packs": [
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "DARK",
+      "level": 3,
+      "atk": 1700,
+      "defense": 1000,
+      "folder": "Dragonling",
+      "id": 216429830,
+      "name": "Apple Dragonling",
+      "desc": "If you have no cards in your GY, or if all monsters in your GY are Plant monsters, you can Special Summon this card (from your hand). If this card is Normal or Special Summoned: You can add 1 Plant \"Dragonling\" monster from your Deck to your hand, except \"Apple Dragonling\", also send the top card of your Deck to the GY. You can only use this effect of \"Apple Dragonling\" once per turn.",
+      "strings": [
+        "Add 1 Plant \"Dragonling\" monster from your Deck to your hand"
+      ],
+      "packs": [
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 3,
+      "atk": 1550,
+      "defense": 1000,
+      "folder": "Dragonling",
+      "id": 216429838,
+      "name": "Mushroom Dragonling",
+      "desc": "If this card is Summoned: You can target 1 Level 3 or lower Plant monster in your GY; Special Summon it, and if you do, send the top card of your Deck to the GY. If this card is sent to the GY by card effect: You can shuffle 1 other \"Dragonling\" monster from your GY into the Deck, then target 1 Plant monster in your GY, except \"Mushroom Dragonling\"; Special Summon it. You can only use each effect of \"Mushroom Dragonling\" once per turn.",
+      "strings": [
+        "Special Summon on summon from grave",
+        "Special Summon from grave"
+      ],
+      "packs": [
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 3,
+      "atk": 1500,
+      "defense": 1000,
+      "folder": "Dragonling",
+      "id": 216429833,
+      "name": "Peanut Dragonling",
+      "desc": "You can discard this card; send the top card of your Deck to the GY. If this card is sent to the GY by card effect: You can send the top 2 cards of your Deck to the GY. You can only use each effect of \"Peanut Dragonling\" once per turn.",
+      "strings": [
+        "Send the top to cards to grave"
+      ],
+      "packs": [
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 2,
+      "atk": 1500,
+      "defense": 1000,
+      "folder": "Dragonling",
+      "id": 216429831,
+      "name": "Banana Dragonling",
+      "desc": "If this card is sent to the GY by card effect: You can Special Summon this card from your GY. You can target 1 Plant \"Dragonling\" monster you control; send the top card of your Deck to the GY, and if you do, it can attack your opponent directly this turn. You can only use each effect of \"Banana Dragonling\" once per turn.",
+      "strings": [
+        "Special Summon this card",
+        "Make targeted monster be able to attack directly"
+      ],
+      "packs": [
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 2,
+      "atk": 400,
+      "defense": 1000,
+      "folder": "Dragonling",
+      "id": 216429835,
+      "name": "Clover Dragonling",
+      "desc": "If this card is Summoned: You can send 1 Plant monster from your Deck to the GY. Once per turn: You can shuffle 2 Level 4 or lower EARTH Plant monsters from your GY into the Deck; draw 1 card.",
+      "strings": [
+        "Send to Grave",
+        "Draw"
+      ],
+      "packs": [
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS"
+        }
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 1,
+      "atk": 1400,
+      "defense": 1000,
+      "folder": "Dragonling",
+      "id": 216429841,
+      "name": "Tomato Dragonling",
+      "desc": "If this card is sent to the GY by card effect: You can Special Summon this card from your GY. If this card is destroyed: You can Special Summon 1 Level 3 or lower \"Dragonling\" monster from your Deck in Attack Position.",
+      "strings": [
+        "Special Summon this card from grave",
+        "special summon (Deck)"
+      ],
+      "packs": [
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS"
+        }
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 8,
+      "atk": 2800,
+      "defense": 1800,
+      "folder": "Dragonling",
+      "id": 216429845,
+      "name": "Lord of the Seasons - Spring Dragon",
+      "desc": "3 Plant monsters\n(This card is always treated as a \"Dragonling\" cards)\nDuring the turn a Plant monster's effect was activated that sends one or more cards from your Deck to the GY, you can Special Summon this card (from your Extra Deck) by Tributing 2 Plant Effect non-Fusion Monsters (in which case you do not use \"Polymerization\"). Choose a number from 1 to 3, send that many cards from the top of your Deck to the GY, and if you do, destroy as many cards on the field as the number of cards sent to the GY. You can only use this effect of \"Lord of Seasons - Spring Dragon\" once per turn.",
+      "archetypes": [
+        "Dragonling"
+      ],
+      "materials": [
+        {
+          "k": "race",
+          "v": "Plant"
+        },
+        {
+          "k": "race",
+          "v": "Plant"
+        },
+        {
+          "k": "race",
+          "v": "Plant"
+        }
+      ],
+      "strings": [
+        "Destory"
+      ],
+      "packs": [
+        {
+          "pack": "CUSTOM-SAVAGE-WILDS",
+          "rarity": "Rare"
+        }
+      ]
     }
   ],
   "_folders": [
-    "Generic"
+    "Generic",
+    "Red-Eyes",
+    "Time Wizard",
+    "Dragonling"
+  ],
+  "archetypes": [
+    {
+      "name": "Dragonling",
+      "code": "0xcf13"
+    }
   ]
 }

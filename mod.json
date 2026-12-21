@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Coroln's Custom Cards",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "author": "Coroln",
   "id": "ccc",
   "icon": "icon.png",
@@ -84,6 +84,14 @@
       "date": "2026-12-20",
       "notes": [
         "changed some weights of cards and relics"
+      ]
+    },
+    {
+      "version": "1.1.5",
+      "date": "2026-12-21",
+      "notes": [
+        "Added \"Dragonling\" Archetype",
+        "Added some \"Red-Eyes\" cards and \"Time Wizard\" cards"
       ]
     }
   ],
