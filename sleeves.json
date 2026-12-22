@@ -9,6 +9,16 @@
       "id": "apophis",
       "tier": "silver",
       "text": "have Coroln's Custom Cards Installed"
+    },
+    {
+      "rule": {
+        "kind": "default"
+      },
+      "name": "Coroln",
+      "id": "coroln",
+      "image": "assets/sleeves/coroln.png",
+      "tier": "silver",
+      "text": "have Coroln's Custom Cards Installed"
     }
   ]
 }
