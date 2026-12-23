@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Coroln's Custom Cards",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "author": "Coroln",
   "id": "ccc",
   "icon": "icon.png",
@@ -100,7 +100,15 @@
       "notes": [
         "Changed some Weigts",
         "added \"Dragonling\" archetype to Weevils character pack",
-        "added some of the cards to Specialized shop pools"
+        "added some of the cards to Specialized shop pools",
+        "added a new sleeve"
+      ]
+    },
+    {
+      "version": "1.1.7",
+      "date": "2026-12-23",
+      "notes": [
+        "Bug fix \"Melon Dragonling\" cost had an old function, negate should now work"
       ]
     }
   ],
